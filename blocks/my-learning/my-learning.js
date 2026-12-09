@@ -4,7 +4,10 @@
  *
  * Calls the ALM Learner API v2 directly from the browser:
  *   GET {apiBase}/user
- *   GET {apiBase}/users/{id}/enrollments?include=learningObject&filter.loTypes=course
+ *   GET {apiBase}/learningObjects?filter.learnerState=enrolled,started,completed&include=enrollment
+ *
+ * The per-user /users/{id}/enrollments endpoint is not used: ALM rejects it for
+ * a learner-scope token ("Approved scopes doesn't have permission").
  *
  * With no learner token the block renders sample data, so the page looks
  * complete before the integration is connected.
@@ -19,7 +22,9 @@ const DEFAULTS = {
   title: 'My Learning',
   'api-base': 'https://learningmanager.adobe.com/primeapi/v2',
   limit: '6',
-  // {id} is replaced with the numeric course id, e.g. course:123 -> 123
+  // ALM learning object types to list, comma separated
+  'lo-types': 'course,learningProgram',
+  // {id} is replaced with the numeric id, e.g. course:123 -> 123
   'course-link': '',
   'sign-in-link': '',
   'catalog-link': '/education',
@@ -72,7 +77,7 @@ async function almGet(apiBase, path, token) {
     },
   });
   if (!resp.ok) {
-    const err = new Error(`ALM request failed: ${resp.status}`);
+    const err = new Error(`ALM request failed: ${resp.status} on ${path.split('?')[0]}`);
     err.status = resp.status;
     throw err;
   }
@@ -86,40 +91,47 @@ function pickLocalized(metadata, locale) {
     || metadata[0];
 }
 
+const STATE_ORDER = { STARTED: 0, ENROLLED: 1, COMPLETED: 2 };
+
 /**
- * Maps a JSON:API enrollments response to the items the block renders.
- * Exported so it can be unit tested without a browser.
+ * Maps a JSON:API learningObjects response (with include=enrollment) to the
+ * items the block renders. Exported so it can be unit tested without a browser.
  */
-export function mapEnrollments(payload, locale = 'en-US') {
+export function mapLearningObjects(payload, locale = 'en-US') {
   const included = new Map((payload.included || []).map((r) => [`${r.type}:${r.id}`, r]));
-  return (payload.data || []).map((enr) => {
-    const a = enr.attributes || {};
-    const loRef = enr.relationships && enr.relationships.learningObject
-      && enr.relationships.learningObject.data;
-    const lo = loRef ? included.get(`${loRef.type}:${loRef.id}`) : null;
-    const la = (lo && lo.attributes) || {};
+  const items = (payload.data || []).map((lo) => {
+    const la = lo.attributes || {};
+    const enrRef = lo.relationships && lo.relationships.enrollment
+      && lo.relationships.enrollment.data;
+    const enr = enrRef ? included.get(`${enrRef.type}:${enrRef.id}`) : null;
+    const ea = (enr && enr.attributes) || {};
     const meta = pickLocalized(la.localizedMetadata, locale);
-    const progress = Number.isFinite(a.progressPercent) ? Math.round(a.progressPercent) : 0;
+    const progress = Number.isFinite(ea.progressPercent) ? Math.round(ea.progressPercent) : 0;
     return {
-      id: loRef ? loRef.id : enr.id,
-      title: meta.name || (loRef ? loRef.id : 'Untitled course'),
-      state: a.state || 'ENROLLED',
+      id: lo.id,
+      title: meta.name || lo.id || 'Untitled course',
+      state: ea.state || 'ENROLLED',
       progress: Math.max(0, Math.min(100, progress)),
       durationSeconds: Number.isFinite(la.duration) ? la.duration : null,
       format: la.loFormat || '',
       imageUrl: la.imageUrl || '',
     };
   });
+  // In progress first, then not started, then completed
+  const rank = (i) => (i.state in STATE_ORDER ? STATE_ORDER[i.state] : 3);
+  return items.sort((a, b) => rank(a) - rank(b));
 }
 
 async function loadFromAlm(cfg, token) {
   const user = await almGet(cfg['api-base'], '/user', token);
-  const userId = user.data && user.data.id;
   const name = (user.data && user.data.attributes && user.data.attributes.name) || '';
   const limit = Math.max(1, Math.min(10, parseInt(cfg.limit, 10) || 6));
-  const query = `?include=learningObject&page[limit]=${limit}&filter.loTypes=course&sort=dateEnrolled`;
-  const enrollments = await almGet(cfg['api-base'], `/users/${encodeURIComponent(userId)}/enrollments${query}`, token);
-  return { name, items: mapEnrollments(enrollments, cfg.locale) };
+  const loTypes = String(cfg['lo-types']).split(',')
+    .map((t) => t.replace(/[^A-Za-z]/g, '')).filter(Boolean).join(',') || 'course';
+  const query = `?page[limit]=${limit}&filter.loTypes=${loTypes}`
+    + '&filter.learnerState=enrolled,started,completed&include=enrollment';
+  const los = await almGet(cfg['api-base'], `/learningObjects${query}`, token);
+  return { name, items: mapLearningObjects(los, cfg.locale) };
 }
 
 function el(tag, className, text) {
@@ -141,7 +153,9 @@ const STATE_ACTION = { ENROLLED: 'Start', STARTED: 'Continue', COMPLETED: 'Revie
 
 function courseHref(cfg, id) {
   if (!cfg['course-link']) return '';
-  return cfg['course-link'].replace('{id}', encodeURIComponent(String(id).replace(/^course:/, '')));
+  // DA may turn the config value into a link, which URL-encodes the braces
+  const template = cfg['course-link'].replace(/%7Bid%7D/i, '{id}');
+  return template.replace('{id}', encodeURIComponent(String(id).replace(/^[A-Za-z]+:/, '')));
 }
 
 function renderItem(cfg, item) {
@@ -233,7 +247,11 @@ export default async function decorate(block) {
     render(block, cfg, await loadFromAlm(cfg, token), 'live');
   } catch (e) {
     if (e.status === 401 || e.status === 403) {
-      try { window.sessionStorage.removeItem(TOKEN_KEY); } catch (ignore) { /* storage unavailable */ }
+      try {
+        window.sessionStorage.removeItem(TOKEN_KEY);
+      } catch (ignore) { /* storage unavailable */ }
+      // eslint-disable-next-line no-console
+      console.warn(`my-learning: ${e.message}; token cleared, showing sample data`);
       render(block, cfg, SAMPLE, 'sample');
     } else {
       // eslint-disable-next-line no-console
