@@ -50,6 +50,18 @@
           "at": "2026-12-09T17:15:23.239Z",
           "verdict": "fail",
           "kind": "fix"
+        },
+        {
+          "label": "pub3",
+          "at": "2026-12-09T17:30:18.838Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "pub4",
+          "at": "2026-12-09T17:45:49.097Z",
+          "verdict": "pass",
+          "kind": "confirm"
         }
       ],
       "decisions": []

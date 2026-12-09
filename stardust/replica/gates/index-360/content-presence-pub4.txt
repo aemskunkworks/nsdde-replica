@@ -1,0 +1,25 @@
+[live-session] waiting to pace live navigations to main--nsdde-replica--aemskunkworks.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 360px (chrome) — origin http://127.0.0.1:8790/ (docH 5743, 55 items, HTTP 200) vs served https://main--nsdde-replica--aemskunkworks.aem.page/ (docH 5743, 59 items, HTTP 200)
+scope: main vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 1 | building pizza that stands up. | 1/1 | 0/0 | 2/2 | 0/1 | - |
+| 2 | what the society does | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 3 | licensure | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 4 | education | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 5 | standards | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 6 | the credential ladder | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 7 | junior dishwasher | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 8 | licensed deep dish line cook | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 9 | supreme pizza king or queen | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 10 | deep-dish with extra cheese structural s | 1/1 | 0/0 | 3/4 | 0/0 | - |
+| 11 | featured courses | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 12 | load-bearing crust fundamentals | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 13 | licensed deep dish line cook exam prep | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 14 | ethics for the practicing engineer | 0/0 | 0/0 | 4/4 | 0/0 | - |
+| 15 | where the society meets | 0/0 | 0/0 | 2/3 | 0/0 | - |
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: none — every visible origin heading and link is visible on the served page
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/index-360/content-presence-pub4.json

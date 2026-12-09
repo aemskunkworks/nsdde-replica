@@ -1,0 +1,58 @@
+{
+  "accepted": [
+    {
+      "kind": "MISSING BODY",
+      "text": "SAUCE (TOP COURSE)",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "TOPPINGS",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "CHEESE",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "CRUST · LOAD-BEARING",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "2.0 IN MIN.",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "SECTION A–A · DDECSS FIG. 4.2",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING BODY",
+      "text": "APPROVED FOR SERVICE",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING ARIA-LABEL",
+      "text": "Section drawing of a deep-dish slice",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    },
+    {
+      "kind": "MISSING ICON",
+      "text": "Section drawing of a deep-dish slice",
+      "root": "main",
+      "reason": "Accepted by the site owner (2026-12-09): the hero section drawing is an authored DA image (EDS authoring, David model D1/#100 — decorate() adds no words). In the source the drawing was <svg role=img aria-label>, so assistive tech heard only the aria-label; the build <img alt> carries the identical text, and the labels remain visible in the drawing."
+    }
+  ]
+}

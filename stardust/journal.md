@@ -22,3 +22,7 @@
 ## handoff — deployed to EDS, one owner decision open (2026-12-09)
 - Repo aemskunkworks/nsdde-replica (main), DA aemskunkworks/nsdde-replica: /index, /nav, /footer written, previewed, published. Media: nsdde/nsdde-logo.svg, nsdde/section-drawing.svg.
 - Published gate pub2: pixel 0.08% @1440/@360, Δh 0, clipped 0, content-presence 0 missing. Remaining: nothing-lost 🟡 for the drawing labels (now inside the authored image). Accepting it is the owner's call — asked.
+
+## handoff end — homepage gate PASS, inner pages live (2026-12-09)
+- Owner accepted the hero drawing labels (stardust/replica/accepted.json, 8 entries). Published gate pub4 exit 0 at 1440 and 360: nothing-lost 0, clipped 0.
+- Inner pages from _import live: /education, /credentials, two course pages, /my-learning (owner-supplied block; ALM sign-in integration pending, sample data until then).

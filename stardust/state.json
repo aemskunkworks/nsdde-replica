@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:replica",
-    "writtenAt": "2026-12-09T16:51:29Z",
+    "writtenAt": "2026-12-09T17:46:10Z",
     "stardustVersion": "0.55.0"
   },
   "site": {
@@ -27,7 +27,7 @@
       "url": "http://127.0.0.1:8790/",
       "title": "National Society for Deep-Dish Engineering",
       "type": "home",
-      "status": "approved",
+      "status": "migrated",
       "history": [
         {
           "status": "extracted",
@@ -45,13 +45,17 @@
           "status": "approved",
           "at": "2026-12-09T16:51:29Z",
           "approvedBy": "user"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-09T17:46:10Z"
         }
       ],
       "stale": false,
       "staleReason": null,
       "currentStatePath": "stardust/current/pages/index.json",
       "prototypePath": "stardust/prototypes/index-proposed.html",
-      "migratedPath": null
+      "migratedPath": "content/index.html"
     }
   ]
 }
