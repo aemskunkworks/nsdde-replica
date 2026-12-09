@@ -25,6 +25,24 @@ main .section.alt .cards .cards-card {
   margin: 0 0 8px;
 }
 
+.cards .cards-title p {
+  margin: 0 0 12px;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-primary);
+}
+
+.cards .cards-title a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards .cards-title a:hover {
+  text-decoration: underline;
+}
+
 .cards .cards-meta p {
   font-size: 0.9rem;
   color: var(--color-muted);

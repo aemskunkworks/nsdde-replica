@@ -47,7 +47,7 @@ main > .section.hero-container {
 }
 
 @media (width >= 821px) {
-  .hero .hero-layout {
+  .hero .hero-layout:has(.hero-figure) {
     grid-template-columns: 1.1fr 0.9fr;
   }
 }

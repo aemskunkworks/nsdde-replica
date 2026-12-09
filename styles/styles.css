@@ -160,8 +160,7 @@ main .section:empty {
   display: none;
 }
 
-/* section eyebrow: the head paragraph above a block's units */
-main .section .default-content-wrapper p,
+/* section eyebrow: label wrapper set by blocks (cards head, hero, columns) */
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 0.8rem;

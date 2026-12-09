@@ -1,0 +1,50 @@
+/* table — block collection table, painted with the NSDDE tokens */
+.table {
+  width: 100%;
+  margin: 24px 0;
+  overflow-x: auto;
+}
+
+.table table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  background: var(--color-surface);
+  font-size: 0.95rem;
+}
+
+main .section.alt .table table {
+  background: var(--color-background);
+}
+
+.table th,
+.table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.table tbody td:first-child {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table td p,
+.table th p {
+  margin: 0;
+}
