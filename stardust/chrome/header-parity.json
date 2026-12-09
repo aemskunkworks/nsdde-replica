@@ -1,0 +1,24 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-09T16:42:34.297Z",
+ "source": "http://127.0.0.1:8790/",
+ "build": "http://127.0.0.1:8791/index-proposed.html",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "prototype",
+ "round": {
+  "label": "compare-1",
+  "kind": "first"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 0,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": []
+}

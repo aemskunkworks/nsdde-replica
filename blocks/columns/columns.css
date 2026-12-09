@@ -1,33 +1,37 @@
-.columns > div {
-  display: flex;
-  flex-direction: column;
+/* columns — lifted from the prototype's .split + .pull-quote (source .split / blockquote) */
+.columns .columns-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--split-gap);
+  align-items: start;
 }
 
-.columns img {
-  width: 100%;
+.columns .eyebrow p {
+  margin: 1em 0;
 }
 
-.columns > div > div {
-  order: 1;
+.columns .columns-quote {
+  margin: 0;
+  padding: 20px 24px;
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-background);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
 }
 
-.columns > div > .columns-img-col {
-  order: 0;
+.columns .columns-quote p {
+  margin: 0;
 }
 
-.columns > div > .columns-img-col img {
-  display: block;
+.columns .columns-cite p {
+  margin-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-muted);
 }
 
-@media (width >= 900px) {
-  .columns > div {
-    align-items: center;
-    flex-direction: unset;
-    gap: 24px;
-  }
-
-  .columns > div > div {
-    flex: 1;
-    order: unset;
+@media (width >= 821px) {
+  .columns .columns-layout {
+    grid-template-columns: 1fr 1fr;
   }
 }

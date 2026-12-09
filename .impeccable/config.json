@@ -1,0 +1,41 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "sfmono-regular",
+        "createdAt": "2026-12-09T16:37:00.625Z",
+        "reason": "replica: monospace stack captured verbatim from source (.clause/.post/cite; _brand-extraction.json type.monoFamily); DESIGN.md prose documents it"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/index-proposed.html"
+        ],
+        "createdAt": "2026-12-09T16:45:22.139Z",
+        "reason": "replica: #f7f3ea paper is the source site's captured palette (--paper); same-design migration forbids palette changes (inconsistency register empty)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "stardust/current/pages/index.html"
+        ],
+        "createdAt": "2026-12-09T16:45:22.161Z",
+        "reason": "replica: #f7f3ea paper is the source site's captured palette (--paper); same-design migration forbids palette changes (inconsistency register empty)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "stardust/current/brand-review.html"
+        ],
+        "createdAt": "2026-12-09T16:45:22.181Z",
+        "reason": "replica: #f7f3ea paper is the source site's captured palette (--paper); same-design migration forbids palette changes (inconsistency register empty)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{"ts":"2026-12-09T16:31:44Z","skill":"stardust:replica","phase":"extract","event":"start"}
+{"ts":"2026-12-09T16:34:33Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"bounded single: index, 1/1 live, design seeded, validate exit 0"}
+{"ts":"2026-12-09T16:34:39Z","skill":"stardust:replica","phase":"preserve-direction","event":"start"}
+{"ts":"2026-12-09T16:35:33Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"verbatim promotion; register empty (pure replica); dynamics 0 rows"}
+{"ts":"2026-12-09T16:35:33Z","skill":"stardust:replica","phase":"recreate","event":"start"}
+{"ts":"2026-12-09T16:38:08Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"index: source-spec 0 off @1440,360"}
+{"ts":"2026-12-09T16:38:08Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start"}
+{"ts":"2026-12-09T16:51:29Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"index 1440: pixel 0.00% dh 0 content none clip 0 header pass; 360: same; cap-probe PASS; motion none; approved by user"}
+{"ts":"2026-12-09T17:02:06Z","skill":"stardust:replica","phase":"handoff","event":"start"}

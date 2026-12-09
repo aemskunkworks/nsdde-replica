@@ -1,0 +1,656 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T16:43:38.822Z",
+    "baseWidth": 1440,
+    "urls": [
+      "http://127.0.0.1:8790/",
+      "http://127.0.0.1:8791/index-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "http://127.0.0.1:8790/",
+    "http://127.0.0.1:8791/index-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 55,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > div.hero > div.wrap",
+        "tier": 2,
+        "share": 0.2,
+        "section": 0,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 568,
+        "via": "fixed",
+        "selector": "main > div.hero > div.wrap > div",
+        "tier": 3,
+        "share": 0.07,
+        "section": 0,
+        "w1": 568,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section > div.wrap",
+        "tier": 2,
+        "share": 0.15,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.alt > div.wrap",
+        "tier": 2,
+        "share": 0.2,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card.tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card.tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card.tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section > div.wrap.split",
+        "tier": 2,
+        "share": 0.11,
+        "section": 3,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section > div.wrap.split > div",
+        "tier": 3,
+        "share": 0.07,
+        "section": 3,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 282,
+        "via": "fixed",
+        "selector": "div.wrap.split > div > p > a.button.secondary",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 282,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section > div.wrap.split > blockquote",
+        "tier": 3,
+        "share": 0.04,
+        "section": 3,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.alt > div.wrap",
+        "tier": 2,
+        "share": 0.25,
+        "section": 4,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.alt > div.wrap > div.grid-3 > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section > div.wrap.split",
+        "tier": 2,
+        "share": 0.09,
+        "section": 5,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section > div.wrap.split > div",
+        "tier": 3,
+        "share": 0.05,
+        "section": 5,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section > div.wrap.split > blockquote",
+        "tier": 3,
+        "share": 0.04,
+        "section": 5,
+        "w1": 516,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > div.hero",
+        "px": 1120,
+        "capSelector": "body > main > div.hero > div.wrap"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section",
+        "px": 1120,
+        "capSelector": "body > main > section > div.wrap"
+      },
+      {
+        "index": 2,
+        "selector": "body > main > section.alt",
+        "px": 1120,
+        "capSelector": "body > main > section.alt > div.wrap"
+      },
+      {
+        "index": 3,
+        "selector": "body > main > section",
+        "px": 1120,
+        "capSelector": "body > main > section > div.wrap.split"
+      },
+      {
+        "index": 4,
+        "selector": "body > main > section.alt",
+        "px": 1120,
+        "capSelector": "body > main > section.alt > div.wrap"
+      },
+      {
+        "index": 5,
+        "selector": "body > main > section",
+        "px": 1120,
+        "capSelector": "body > main > section > div.wrap.split"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 70
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 55,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.hero > div.container",
+        "tier": 2,
+        "share": 0.2,
+        "section": 0,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 568,
+        "via": "fixed",
+        "selector": "main > section.hero > div.container > div.hero__copy",
+        "tier": 3,
+        "share": 0.07,
+        "section": 0,
+        "w1": 568,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 464,
+        "via": "fixed",
+        "selector": "main > section.hero > div.container > div.hero__figure",
+        "tier": 3,
+        "share": 0.13,
+        "section": 0,
+        "w1": 464,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.band > div.container",
+        "tier": 2,
+        "share": 0.15,
+        "section": 1,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.band.band--alt > div.container",
+        "tier": 2,
+        "share": 0.2,
+        "section": 2,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card.card--tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card.card--tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card.card--tier",
+        "tier": 4,
+        "share": 0.05,
+        "section": 2,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.band > div.container.split",
+        "tier": 2,
+        "share": 0.11,
+        "section": 3,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section.band > div.container.split > div",
+        "tier": 3,
+        "share": 0.07,
+        "section": 3,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 282,
+        "via": "fixed",
+        "selector": "div.container.split > div > p > a.button.button--secondary",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 282,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section.band > div.container.split > blockquote.pull-quote",
+        "tier": 3,
+        "share": 0.04,
+        "section": 3,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.band.band--alt > div.container",
+        "tier": 2,
+        "share": 0.25,
+        "section": 4,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 341,
+        "via": "fixed",
+        "selector": "section.band.band--alt > div.container > div.cards > div.card",
+        "tier": 4,
+        "share": 0.07,
+        "section": 4,
+        "w1": 341,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1120,
+        "via": "max-width",
+        "selector": "body > main > section.band > div.container.split",
+        "tier": 2,
+        "share": 0.09,
+        "section": 5,
+        "w1": 1120,
+        "maxWidth": "1120px"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section.band > div.container.split > div",
+        "tier": 3,
+        "share": 0.05,
+        "section": 5,
+        "w1": 516,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 516,
+        "via": "fixed",
+        "selector": "main > section.band > div.container.split > blockquote.pull-quote",
+        "tier": 3,
+        "share": 0.04,
+        "section": 5,
+        "w1": 516,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.hero",
+        "px": 1120,
+        "capSelector": "body > main > section.hero > div.container"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.band",
+        "px": 1120,
+        "capSelector": "body > main > section.band > div.container"
+      },
+      {
+        "index": 2,
+        "selector": "body > main > section.band.band--alt",
+        "px": 1120,
+        "capSelector": "body > main > section.band.band--alt > div.container"
+      },
+      {
+        "index": 3,
+        "selector": "body > main > section.band",
+        "px": 1120,
+        "capSelector": "body > main > section.band > div.container.split"
+      },
+      {
+        "index": 4,
+        "selector": "body > main > section.band.band--alt",
+        "px": 1120,
+        "capSelector": "body > main > section.band.band--alt > div.container"
+      },
+      {
+        "index": 5,
+        "selector": "body > main > section.band",
+        "px": 1120,
+        "capSelector": "body > main > section.band > div.container.split"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1120,
+    "contentFrom": "module",
+    "maxCap": 1120,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 71
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1120px = build 1120px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/6",
+        "detail": "1120px = 1120px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+}

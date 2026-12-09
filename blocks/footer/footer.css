@@ -1,20 +1,28 @@
+/* footer — lifted from the prototype's .site-footer (source footer.site) */
 footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+  padding: 40px 0;
+  background: var(--color-primary-deep);
+  color: var(--color-footer-text);
+  font-size: 0.9rem;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .footer-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
 }
 
-footer .footer p {
-  margin: 0;
+footer .footer-container a:any-link {
+  color: var(--color-surface);
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
-  }
+footer .footer-container p {
+  margin: 1em 0;
+}
+
+footer .footer-note p {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(255 255 255 / 20%);
+  color: var(--color-surface);
 }

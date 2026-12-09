@@ -1,0 +1,392 @@
+{
+ "source": "http://127.0.0.1:8791/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Standards · Licensure · Education"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Building pizza that stands up."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "The National Society for Deep-Dish Engineering sets the standards, licenses the practitioners and educates the profession responsible for the structural integrity of deep-dish pizza."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Explore education",
+     "href": "/education"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "SAUCE (TOP COURSE)"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "TOPPINGS"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "CHEESE"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "CRUST · LOAD-BEARING"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "2.0 IN MIN."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "SECTION A–A · DDECSS FIG. 4.2"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "APPROVED FOR SERVICE"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Clause 1 · Purpose"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "What the Society does"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Licensure"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Three credentials, each earned by examination and maintained through continuing education."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Education"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Courses, simulations and examination preparation, with professional development hours recorded automatically."
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Standards"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "The Deep-Dish with Extra Cheese Structural Standards, the profession's governing code since its first edition."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Clause 2 · Credentials"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "The credential ladder"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "JD"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Junior Dishwasher"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "The entry credential for new members and students."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "LDDLC"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Licensed Deep Dish Line Cook"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "The professional license, renewed with 30 professional development hours every two years."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "BY INVITATION"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Supreme Pizza King or Queen"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "The Society's highest designation. Fewer than 40 members hold it."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 11,
+   "repeats": [
+    {
+     "unitSelector": "DIV.card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Clause 3 · The Standard"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Deep-Dish with Extra Cheese Structural Standards"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "DDECSS governs materials, vertical elements, layer sequencing, thermal performance and service. Members receive every revision at no charge."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "See courses on the Standard",
+     "href": "/education"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "DDECSS is revised every three years, or within 90 days of any reinterpretation of milk pasteurization regulations, whichever comes first. Emergency addenda may be issued during mozzarella supply events."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "DDECSS 1.3 · Revision Cycle"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Clause 4 · Education"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Featured courses"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Load-Bearing Crust Fundamentals"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Set the crust wall height, apply the load, and find out whether it holds."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Interactive simulation · 4 hours"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Members $195 · Non-members $295"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Licensed Deep Dish Line Cook Exam Prep"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Everything on the licensure examination, in the order the examination asks it."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Learning path with certificate · 12 hours"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Members $495 · Non-members $695"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Ethics for the Practicing Engineer"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Case study: a customer requests thin crust."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Mandatory annual module · 1 hour"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Members free · Non-members $45"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "DIV.card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "band",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Clause 5 · Chapters"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Where the Society meets"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Chicagoland, Detroit, New York (probationary) and a student chapter. The annual Deep-Dish Structures Congress convenes in Chicago each autumn."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "The Naples Chapter meets informally, at no fixed address, and has not yet acknowledged the Society in writing. Its existence is noted in all membership materials."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Bylaws, Article IX · Honorary Chapters"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": []
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://127.0.0.1:8791/index-proposed.html",
+ "at": "2026-12-09T16:42:10.259Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "National Society for Deep-Dish Engineering",
+     "key": "national society for deepdish engineering",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>a",
+     "href": "http://127.0.0.1:8791/",
+     "expanded": null,
+     "rect": [
+      24,
+      30,
+      188,
+      82
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Education",
+     "key": "education",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(1)>a",
+     "href": "http://127.0.0.1:8791/education",
+     "expanded": null,
+     "rect": [
+      236,
+      17,
+      82,
+      21
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Credentials",
+     "key": "credentials",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(2)>a",
+     "href": "http://127.0.0.1:8791/credentials",
+     "expanded": null,
+     "rect": [
+      236,
+      59,
+      93,
+      21
+     ],
+     "actions": {}
+    },
+    {
+     "name": "My Learning",
+     "key": "my learning",
+     "role": "link",
+     "kind": "account",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(3)>a",
+     "href": "http://127.0.0.1:8791/my-learning",
+     "expanded": null,
+     "rect": [
+      236,
+      101,
+      100,
+      21
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 142,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 142,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 142,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 142,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 3,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "National Society for Deep-Dish Engineering",
+     "key": "national society for deepdish engineering",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>a",
+     "href": "http://127.0.0.1:8791/",
+     "expanded": null,
+     "rect": [
+      184,
+      14,
+      437,
+      44
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Education",
+     "key": "education",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(1)>a",
+     "href": "http://127.0.0.1:8791/education",
+     "expanded": null,
+     "rect": [
+      933,
+      25,
+      82,
+      21
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Credentials",
+     "key": "credentials",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(2)>a",
+     "href": "http://127.0.0.1:8791/credentials",
+     "expanded": null,
+     "rect": [
+      1039,
+      25,
+      93,
+      21
+     ],
+     "actions": {}
+    },
+    {
+     "name": "My Learning",
+     "key": "my learning",
+     "role": "link",
+     "kind": "account",
+     "sel": "body>header>div>nav>ul>li:nth-of-type(3)>a",
+     "href": "http://127.0.0.1:8791/my-learning",
+     "expanded": null,
+     "rect": [
+      1156,
+      25,
+      100,
+      21
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 73,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 73,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 73,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 73,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 3,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

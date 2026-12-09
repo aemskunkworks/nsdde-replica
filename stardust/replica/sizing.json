@@ -1,0 +1,99 @@
+{
+  "containerMaxWidth": "1120px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1120,
+      "via": "max-width",
+      "selector": "body > main > div.hero > div.wrap",
+      "pages": [
+        "http://127.0.0.1:8790/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 568,
+      "via": "fixed",
+      "selector": "main > div.hero > div.wrap > div",
+      "pages": [
+        "http://127.0.0.1:8790/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 516,
+      "via": "fixed",
+      "selector": "main > section > div.wrap.split > div",
+      "pages": [
+        "http://127.0.0.1:8790/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 341,
+      "via": "fixed",
+      "selector": "section > div.wrap > div.grid-3 > div.card",
+      "pages": [
+        "http://127.0.0.1:8790/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 282,
+      "via": "fixed",
+      "selector": "div.wrap.split > div > p > a.button.secondary",
+      "pages": [
+        "http://127.0.0.1:8790/"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 0,
+      "selector": "body > main > div.hero",
+      "px": 1120
+    },
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 1,
+      "selector": "body > main > section",
+      "px": 1120
+    },
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 2,
+      "selector": "body > main > section.alt",
+      "px": 1120
+    },
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 3,
+      "selector": "body > main > section",
+      "px": 1120
+    },
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 4,
+      "selector": "body > main > section.alt",
+      "px": 1120
+    },
+    {
+      "url": "http://127.0.0.1:8790/",
+      "section": 5,
+      "selector": "body > main > section",
+      "px": 1120
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T16:32:39.759Z",
+    "baseWidth": 1440,
+    "urls": [
+      "http://127.0.0.1:8790/"
+    ]
+  }
+}

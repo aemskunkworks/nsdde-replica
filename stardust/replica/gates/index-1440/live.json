@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "http://127.0.0.1:8790/",
+  "width": 1440,
+  "at": "2026-12-09T16:38:33.093Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-09T16:38:33.093Z",
+    "height": 2997
+  }
+}

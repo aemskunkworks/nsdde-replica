@@ -1,27 +1,47 @@
-.cards > ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+/* cards — lifted from the prototype's .cards / .card (source .grid-3 / .card) */
+.cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-gap);
+  margin-top: 24px;
 }
 
-.cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+.cards .cards-card {
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  background: var(--color-surface);
 }
 
-.cards .cards-card-body {
-  margin: 16px;
+.cards.tier .cards-card {
+  border-top-color: var(--color-secondary);
 }
 
-.cards .cards-card-image {
-  line-height: 0;
+main .section.alt .cards .cards-card {
+  background: var(--color-background);
 }
 
-.cards > ul > li img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+.cards .cards-card p {
+  margin: 0 0 8px;
+}
+
+.cards .cards-meta p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.cards .cards-post p {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-accent);
+}
+
+.cards-container .default-content-wrapper h2 {
+  margin-bottom: 12px;
+}
+
+@media (width >= 821px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }

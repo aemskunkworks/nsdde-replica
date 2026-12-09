@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-09T16:39:30.579Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-09T16:40:24.869Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-09T16:41:50.210Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "confirm",
+          "at": "2026-12-09T16:43:30.750Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "header-contract-iter3.txt: NOT COMPARED was the only failing line; content-diff-iter3.txt none, clip-iter3.txt Clipped 0, pixel 0.00%; header contract now recorded and chrome-compare 0 errors (stardust/chrome/header-parity.json)",
+          "at": "2026-12-09T16:42:54.952Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

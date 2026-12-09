@@ -1,0 +1,317 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T16:33:27.947Z",
+    "readArtifacts": [
+      "http://127.0.0.1:8790/",
+      "stardust/current/pages/index.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/replica/sizing.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0",
+    "notes": [
+      "Source is a local file served on 127.0.0.1:8790 (fictional demo association).",
+      "No favicon on source."
+    ]
+  },
+  "site": {
+    "name": "National Society for Deep-Dish Engineering",
+    "tagline": "Building pizza that stands up.",
+    "originUrl": "http://127.0.0.1:8790"
+  },
+  "origins": [
+    {
+      "origin": "http://127.0.0.1:8790",
+      "role": "primary",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "logo": {
+    "kind": "inline-svg",
+    "path": "stardust/current/assets/logo.svg",
+    "source": {
+      "url": "http://127.0.0.1:8790/",
+      "selector": "header.site .brand svg"
+    },
+    "wordmark": "National Society for Deep-Dish Engineering"
+  },
+  "favicon": null,
+  "palette": [
+    {
+      "value": "#f7f3ea",
+      "role": "background",
+      "token": "--paper",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "body",
+          "prop": "background-color"
+        }
+      ]
+    },
+    {
+      "value": "#ffffff",
+      "role": "surface",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "header.site, section.alt, .card",
+          "prop": "background-color"
+        }
+      ]
+    },
+    {
+      "value": "#1c2530",
+      "role": "text",
+      "token": "--ink",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "body",
+          "prop": "color"
+        }
+      ]
+    },
+    {
+      "value": "#1f3a5f",
+      "role": "primary",
+      "token": "--blueprint",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "h2, .hero, a",
+          "prop": "color/background-color"
+        }
+      ]
+    },
+    {
+      "value": "#142842",
+      "role": "primary-deep",
+      "token": "--blueprint-deep",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "footer.site",
+          "prop": "background-color"
+        }
+      ]
+    },
+    {
+      "value": "#c8102e",
+      "role": "accent",
+      "token": "--tomato",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": ".button, .clause",
+          "prop": "background-color/color"
+        }
+      ]
+    },
+    {
+      "value": "#c99a3b",
+      "role": "secondary",
+      "token": "--crust",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": ".tier, .hero .clause",
+          "prop": "border-top-color/color"
+        }
+      ]
+    },
+    {
+      "value": "#55606e",
+      "role": "muted",
+      "token": "--muted",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": ".card .meta, blockquote cite",
+          "prop": "color"
+        }
+      ]
+    },
+    {
+      "value": "#d8d2c4",
+      "role": "border",
+      "token": "--line",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": ".card, header.site",
+          "prop": "border-color"
+        }
+      ]
+    },
+    {
+      "value": "#e8eef6",
+      "role": "hero-text",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": ".hero",
+          "prop": "color"
+        }
+      ]
+    },
+    {
+      "value": "#c9d3e0",
+      "role": "footer-text",
+      "sources": [
+        {
+          "url": "http://127.0.0.1:8790/",
+          "selector": "footer.site",
+          "prop": "color"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "stack": "Georgia, \"Times New Roman\", serif",
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "54.4px",
+          "fontWeight": 700,
+          "lineHeight": 1.2
+        },
+        "h2": {
+          "fontSize": "30.4px",
+          "fontWeight": 700,
+          "lineHeight": 1.2
+        },
+        "h3": {
+          "fontSize": "19.2px",
+          "fontWeight": 700,
+          "lineHeight": 1.2
+        }
+      },
+      "source": {
+        "url": "http://127.0.0.1:8790/",
+        "selector": "h1,h2,h3",
+        "prop": "font-family"
+      }
+    },
+    "bodyFamily": {
+      "stack": "\"Helvetica Neue\", Arial, sans-serif",
+      "sizes": [
+        "17px"
+      ],
+      "weights": [
+        400
+      ],
+      "lineHeights": [
+        1.6
+      ],
+      "source": {
+        "url": "http://127.0.0.1:8790/",
+        "selector": "body",
+        "prop": "font"
+      }
+    },
+    "monoFamily": {
+      "stack": "\"SFMono-Regular\", Consolas, \"Liberation Mono\", monospace",
+      "source": {
+        "url": "http://127.0.0.1:8790/",
+        "selector": ".clause, .post, cite",
+        "prop": "font-family"
+      }
+    },
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "note": "h1 clamp(2.2rem,5vw,3.4rem); h2 1.9rem; h3 1.2rem"
+    },
+    "webfonts": []
+  },
+  "spacing": {
+    "scale": [
+      12,
+      24,
+      40,
+      64,
+      72
+    ],
+    "sectionPadding": "64px",
+    "gridGap": "24px",
+    "containerMaxWidth": "1120px",
+    "gutter": "24px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "4px"
+    },
+    "shadows": [],
+    "gradients": [
+      "hero blueprint grid: 1px lines rgba(255,255,255,0.06) every 32px"
+    ],
+    "patterns": [
+      "card with 4px top rule",
+      "monospace clause eyebrow",
+      "blockquote with 4px tomato left rule"
+    ]
+  },
+  "componentStyle": {
+    "button": {
+      "background": "#c8102e",
+      "color": "#ffffff",
+      "borderRadius": "4px",
+      "padding": "12px 22px",
+      "fontWeight": 700
+    },
+    "buttonSecondary": {
+      "background": "transparent",
+      "color": "#1f3a5f",
+      "border": "2px solid #1f3a5f",
+      "borderRadius": "4px"
+    },
+    "card": {
+      "background": "#ffffff",
+      "border": "1px solid #d8d2c4",
+      "borderTop": "4px solid #1f3a5f",
+      "padding": "24px"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "selector": "header.site",
+      "pages": [
+        "index"
+      ]
+    },
+    {
+      "name": "site-footer",
+      "selector": "footer.site",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Building pizza that stands up.",
+    "firstParagraph": "The National Society for Deep-Dish Engineering sets the standards, licenses the practitioners and educates the profession responsible for the structural integrity of deep-dish pizza.",
+    "ctas": [
+      "Explore education",
+      "See courses on the Standard"
+    ],
+    "links": [
+      "Education",
+      "Credentials",
+      "My Learning"
+    ],
+    "heroImage": {
+      "kind": "inline-svg",
+      "selector": ".hero svg",
+      "note": "section drawing of a deep-dish slice"
+    },
+    "heroMedium": null
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "brand"
+}

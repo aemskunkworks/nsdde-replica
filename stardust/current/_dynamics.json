@@ -1,0 +1,57 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-09T16:35:14.116Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "http://127.0.0.1:8790/"
+  ]
+ },
+ "pages": {
+  "/": {
+   "url": "http://127.0.0.1:8790/",
+   "status": 200,
+   "host": "127.0.0.1:8790",
+   "title": "National Society for Deep-Dish Engineering",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 5
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 0,
+   "inlineFetch": false,
+   "mainText": 2523,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "127.0.0.1:8790": 1
+   },
+   "thirdPartyHosts": [],
+   "scripts": [],
+   "firstPartyApi": [],
+   "thirdPartyXhr": [],
+   "postBodies": [],
+   "textAtLoad": 2523,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": []
+}

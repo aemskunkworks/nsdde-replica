@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300">
+        <g fill="none" stroke="#cfe0f5" stroke-width="1.5" font-family="Consolas, monospace" font-size="12">
+          <path d="M60 230 L380 230 L380 90 L352 90 L352 205 L88 205 L88 90 L60 90 Z" fill="#c99a3b" fill-opacity="0.9" stroke="#fff"></path>
+          <rect x="88" y="182" width="264" height="23" fill="#f3e2a6" stroke="#fff"></rect>
+          <rect x="88" y="150" width="264" height="32" fill="#8a5a3c" fill-opacity="0.85" stroke="#fff"></rect>
+          <rect x="88" y="118" width="264" height="32" fill="#c8102e" stroke="#fff"></rect>
+          <line x1="30" y1="90" x2="30" y2="230"></line><line x1="24" y1="90" x2="36" y2="90"></line><line x1="24" y1="230" x2="36" y2="230"></line>
+          <line x1="60" y1="258" x2="380" y2="258"></line><line x1="60" y1="252" x2="60" y2="264"></line><line x1="380" y1="252" x2="380" y2="264"></line>
+          <g stroke="none" fill="#fff">
+            <text x="220" y="139" text-anchor="middle">SAUCE (TOP COURSE)</text>
+            <text x="220" y="171" text-anchor="middle">TOPPINGS</text>
+            <text x="220" y="198" text-anchor="middle" fill="#1c2530">CHEESE</text>
+            <text x="220" y="222" text-anchor="middle" fill="#1c2530">CRUST · LOAD-BEARING</text>
+            <text x="14" y="164" transform="rotate(-90 14 164)" text-anchor="middle">2.0 IN MIN.</text>
+            <text x="220" y="278" text-anchor="middle">SECTION A–A · DDECSS FIG. 4.2</text>
+            <text x="220" y="70" text-anchor="middle" fill="#c99a3b">APPROVED FOR SERVICE</text>
+          </g>
+        </g>
+      </svg>

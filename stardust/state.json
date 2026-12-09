@@ -1,0 +1,57 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-09T16:51:29Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "http://127.0.0.1:8790",
+    "deployUrl": null,
+    "extractedAt": "2026-12-09T16:33:43.574Z",
+    "pageCap": 1,
+    "totalDiscovered": 1,
+    "crawled": 1
+  },
+  "direction": {
+    "resolvedAt": "2026-12-09T16:35:03.762Z",
+    "phrase": "/stardust:replica file:///Users/lisabrown/Downloads/nsdde-homepage.html",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T16:33:43.574Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "http://127.0.0.1:8790/",
+      "title": "National Society for Deep-Dish Engineering",
+      "type": "home",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T16:32:10.606Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-09T16:35:03Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-09T16:38:08Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-09T16:51:29Z",
+          "approvedBy": "user"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    }
+  ]
+}

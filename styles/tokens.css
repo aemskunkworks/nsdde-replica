@@ -1,0 +1,26 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --color-background: #f7f3ea;
+  --color-surface: #ffffff;
+  --color-text: #1c2530;
+  --color-primary: #1f3a5f;
+  --color-primary-deep: #142842;
+  --color-accent: #c8102e;
+  --color-secondary: #c99a3b;
+  --color-muted: #55606e;
+  --color-border: #d8d2c4;
+  --color-hero-text: #e8eef6;
+  --color-footer-text: #c9d3e0;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --spacing-12: 12px;
+  --spacing-24: 24px;
+  --spacing-40: 40px;
+  --spacing-64: 64px;
+  --spacing-72: 72px;
+  --spacing-section: 64px;
+  --spacing-gap: 24px;
+  --radius-primary: 4px;
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>National Society for Deep-Dish Engineering</title>
+<meta name="description" content="Standards, licensure and continuing education for the deep-dish engineering profession. A fictional association created for demonstration purposes.">
+<style>
+  :root {
+    --blueprint: #1f3a5f;
+    --blueprint-deep: #142842;
+    --tomato: #c8102e;
+    --crust: #c99a3b;
+    --paper: #f7f3ea;
+    --ink: #1c2530;
+    --muted: #55606e;
+    --line: #d8d2c4;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: "Helvetica Neue", Arial, sans-serif;
+    --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+  a { color: var(--blueprint); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: var(--serif); color: var(--blueprint); line-height: 1.2; margin: 0 0 12px; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); color: #fff; }
+  h2 { font-size: 1.9rem; }
+  h3 { font-size: 1.2rem; }
+  .clause { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tomato); }
+
+  header.site { background: #fff; border-bottom: 1px solid var(--line); }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--blueprint); font-family: var(--serif); font-weight: 700; }
+  .brand svg { width: 44px; height: 44px; }
+  nav ul { display: flex; gap: 24px; list-style: none; margin: 0; padding: 0; }
+  nav a { text-decoration: none; font-weight: 600; }
+  .button { display: inline-block; padding: 12px 22px; border-radius: 4px; background: var(--tomato); color: #fff; font-weight: 700; text-decoration: none; }
+  .button.secondary { background: transparent; color: var(--blueprint); border: 2px solid var(--blueprint); }
+
+  .hero { background: var(--blueprint); color: #e8eef6;
+    background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 32px 32px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+  .hero p { font-size: 1.15rem; max-width: 34em; }
+  .hero .clause { color: var(--crust); }
+  .hero svg { width: 100%; height: auto; }
+
+  section { padding: 64px 0; }
+  section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+  .card { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--blueprint); padding: 24px; }
+  section.alt .card { background: var(--paper); }
+  .card p { margin: 0 0 8px; }
+  .card .meta { font-size: 0.9rem; color: var(--muted); }
+  .tier { border-top-color: var(--crust); }
+  .tier .post { font-family: var(--mono); color: var(--tomato); font-size: 0.85rem; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  blockquote { margin: 0; padding: 20px 24px; border-left: 4px solid var(--tomato); background: var(--paper); font-family: var(--serif); font-size: 1.1rem; }
+  blockquote cite { display: block; margin-top: 10px; font-family: var(--mono); font-size: 0.8rem; font-style: normal; color: var(--muted); }
+
+  footer.site { background: var(--blueprint-deep); color: #c9d3e0; padding: 40px 0; font-size: 0.9rem; }
+  footer.site a { color: #fff; }
+  footer.site .fict { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.2); color: #fff; }
+
+  @media (max-width: 820px) {
+    .hero .wrap, .split, .grid-3 { grid-template-columns: 1fr; }
+    nav ul { gap: 14px; flex-wrap: wrap; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1f3a5f"></circle><circle cx="24" cy="24" r="17" fill="none" stroke="#c99a3b" stroke-width="1.5"></circle><path d="M13 30 L35 30 L35 22 L32 22 L32 27 L16 27 L16 22 L13 22 Z" fill="#c99a3b"></path><rect x="16" y="23.5" width="16" height="3.5" fill="#c8102e"></rect></svg>
+      <span>National Society for Deep-Dish Engineering</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/education">Education</a></li>
+        <li><a href="/credentials">Credentials</a></li>
+        <li><a href="/my-learning">My Learning</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="clause">Standards · Licensure · Education</p>
+        <h1>Building pizza that stands up.</h1>
+        <p>The National Society for Deep-Dish Engineering sets the standards, licenses the practitioners and educates the profession responsible for the structural integrity of deep-dish pizza.</p>
+        <p><a class="button" href="/education">Explore education</a></p>
+      </div>
+      <svg viewBox="0 0 440 300" role="img" aria-label="Section drawing of a deep-dish slice with labeled layers">
+        <g fill="none" stroke="#cfe0f5" stroke-width="1.5" font-family="Consolas, monospace" font-size="12">
+          <path d="M60 230 L380 230 L380 90 L352 90 L352 205 L88 205 L88 90 L60 90 Z" fill="#c99a3b" fill-opacity="0.9" stroke="#fff"></path>
+          <rect x="88" y="182" width="264" height="23" fill="#f3e2a6" stroke="#fff"></rect>
+          <rect x="88" y="150" width="264" height="32" fill="#8a5a3c" fill-opacity="0.85" stroke="#fff"></rect>
+          <rect x="88" y="118" width="264" height="32" fill="#c8102e" stroke="#fff"></rect>
+          <line x1="30" y1="90" x2="30" y2="230"></line><line x1="24" y1="90" x2="36" y2="90"></line><line x1="24" y1="230" x2="36" y2="230"></line>
+          <line x1="60" y1="258" x2="380" y2="258"></line><line x1="60" y1="252" x2="60" y2="264"></line><line x1="380" y1="252" x2="380" y2="264"></line>
+          <g stroke="none" fill="#fff">
+            <text x="220" y="139" text-anchor="middle">SAUCE (TOP COURSE)</text>
+            <text x="220" y="171" text-anchor="middle">TOPPINGS</text>
+            <text x="220" y="198" text-anchor="middle" fill="#1c2530">CHEESE</text>
+            <text x="220" y="222" text-anchor="middle" fill="#1c2530">CRUST · LOAD-BEARING</text>
+            <text x="14" y="164" transform="rotate(-90 14 164)" text-anchor="middle">2.0 IN MIN.</text>
+            <text x="220" y="278" text-anchor="middle">SECTION A–A · DDECSS FIG. 4.2</text>
+            <text x="220" y="70" text-anchor="middle" fill="#c99a3b">APPROVED FOR SERVICE</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <p class="clause">Clause 1 · Purpose</p>
+      <h2>What the Society does</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Licensure</h3><p>Three credentials, each earned by examination and maintained through continuing education.</p></div>
+        <div class="card"><h3>Education</h3><p>Courses, simulations and examination preparation, with professional development hours recorded automatically.</p></div>
+        <div class="card"><h3>Standards</h3><p>The Deep-Dish with Extra Cheese Structural Standards, the profession's governing code since its first edition.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <p class="clause">Clause 2 · Credentials</p>
+      <h2>The credential ladder</h2>
+      <div class="grid-3">
+        <div class="card tier"><p class="post">JD</p><h3>Junior Dishwasher</h3><p>The entry credential for new members and students.</p></div>
+        <div class="card tier"><p class="post">LDDLC</p><h3>Licensed Deep Dish Line Cook</h3><p>The professional license, renewed with 30 professional development hours every two years.</p></div>
+        <div class="card tier"><p class="post">BY INVITATION</p><h3>Supreme Pizza King or Queen</h3><p>The Society's highest designation. Fewer than 40 members hold it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="clause">Clause 3 · The Standard</p>
+        <h2>Deep-Dish with Extra Cheese Structural Standards</h2>
+        <p>DDECSS governs materials, vertical elements, layer sequencing, thermal performance and service. Members receive every revision at no charge.</p>
+        <p><a class="button secondary" href="/education">See courses on the Standard</a></p>
+      </div>
+      <blockquote>
+        DDECSS is revised every three years, or within 90 days of any reinterpretation of milk pasteurization regulations, whichever comes first. Emergency addenda may be issued during mozzarella supply events.
+        <cite>DDECSS 1.3 · Revision Cycle</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <p class="clause">Clause 4 · Education</p>
+      <h2>Featured courses</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Load-Bearing Crust Fundamentals</h3><p>Set the crust wall height, apply the load, and find out whether it holds.</p><p class="meta">Interactive simulation · 4 hours</p><p class="meta">Members $195 · Non-members $295</p></div>
+        <div class="card"><h3>Licensed Deep Dish Line Cook Exam Prep</h3><p>Everything on the licensure examination, in the order the examination asks it.</p><p class="meta">Learning path with certificate · 12 hours</p><p class="meta">Members $495 · Non-members $695</p></div>
+        <div class="card"><h3>Ethics for the Practicing Engineer</h3><p>Case study: a customer requests thin crust.</p><p class="meta">Mandatory annual module · 1 hour</p><p class="meta">Members free · Non-members $45</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <p class="clause">Clause 5 · Chapters</p>
+        <h2>Where the Society meets</h2>
+        <p>Chicagoland, Detroit, New York (probationary) and a student chapter. The annual Deep-Dish Structures Congress convenes in Chicago each autumn.</p>
+      </div>
+      <blockquote>
+        The Naples Chapter meets informally, at no fixed address, and has not yet acknowledged the Society in writing. Its existence is noted in all membership materials.
+        <cite>Bylaws, Article IX · Honorary Chapters</cite>
+      </blockquote>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>National Society for Deep-Dish Engineering · River North, Chicago</p>
+    <p><a href="/education">Education</a> · <a href="/credentials">Credentials</a> · <a href="/my-learning">My Learning</a></p>
+    <p class="fict">A fictional association created for demonstration purposes.</p>
+  </div>
+</footer>
+
+
+
+</body></html>

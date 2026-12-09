@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand review — National Society for Deep-Dish Engineering (current state)</title>
+<style>
+:root{--blueprint:#1f3a5f;--deep:#142842;--tomato:#c8102e;--crust:#c99a3b;--paper:#f7f3ea;--ink:#1c2530;--muted:#55606e;--line:#d8d2c4;--serif:Georgia,"Times New Roman",serif;--sans:"Helvetica Neue",Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans)}
+nav.top{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 24px;display:flex;gap:20px;font-weight:600;z-index:1}
+nav.top a{color:var(--blueprint);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}section{padding:48px 0;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:var(--serif);color:var(--blueprint);line-height:1.2}
+.eyebrow{font:0.8rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--tomato)}
+.cite{font:0.8rem var(--mono);color:var(--muted)}
+.callout{background:#fff;border:1px solid var(--line);border-top:4px solid var(--crust);padding:16px 20px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.sw{background:#fff;border:1px solid var(--line)}.sw i{display:block;height:64px}.sw p{margin:0;padding:8px 10px;font-size:.85rem}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--tomato);padding:20px;margin-top:16px}
+</style></head><body>
+<nav class="top"><a href="#coverage">Coverage</a><a href="#tensions">Tensions</a><a href="#palette">Palette</a><a href="#type">Typography</a><a href="#components">Components</a><a href="#voice">Voice</a></nav>
+<main class="wrap">
+<section id="coverage"><p class="eyebrow">Current state · descriptive</p><h1>National Society for Deep-Dish Engineering</h1>
+<div class="callout"><strong>Coverage:</strong> 1 of 1 page captured live (Playwright, HTTP 200). There is no favicon, no web fonts, no hover or motion states, and no logo variants beyond the inline SVG roundel.<br><span class="cite">stardust/current/_crawl-log.json · pages/index.json</span></div></section>
+<section id="tensions"><p class="eyebrow">Tensions · mechanical detectors</p><h2>2 tensions</h2>
+<div class="card"><h3>T-scale</h3><p>The type scale is ad-hoc (54.4px → 30.4px → 19.2px, with no consistent ratio). Direct would need to decide whether the target adopts a modular scale. <em>Under replica, the measured scale is kept as is.</em></p><p class="cite">_brand-extraction.json § type.scaleAudit</p></div>
+<div class="card"><h3>T-logo-variants</h3><p>Only one logo variant was captured (an inline SVG in <code>header.site .brand</code>). A redesign would need a monochrome, inverted or SVG variant set. Under replica, the single variant is kept.</p><p class="cite">_brand-extraction.json § logo</p></div></section>
+<section id="palette"><p class="eyebrow">Palette</p><h2>Colours</h2><div class="swatches">
+<div class="sw"><i style="background:#f7f3ea"></i><p>Paper · #f7f3ea</p></div><div class="sw"><i style="background:#fff"></i><p>Surface · #ffffff</p></div>
+<div class="sw"><i style="background:#1c2530"></i><p>Ink · #1c2530</p></div><div class="sw"><i style="background:#1f3a5f"></i><p>Blueprint · #1f3a5f</p></div>
+<div class="sw"><i style="background:#142842"></i><p>Blueprint deep · #142842</p></div><div class="sw"><i style="background:#c8102e"></i><p>Tomato · #c8102e</p></div>
+<div class="sw"><i style="background:#c99a3b"></i><p>Crust · #c99a3b</p></div><div class="sw"><i style="background:#55606e"></i><p>Muted · #55606e</p></div>
+<div class="sw"><i style="background:#d8d2c4"></i><p>Line · #d8d2c4</p></div></div><p class="cite">_brand-extraction.json § palette · _computed-styles.json § aggregate.colors</p></section>
+<section id="type"><p class="eyebrow">Typography</p><h2>Georgia over Helvetica Neue</h2><h1 style="font-size:54.4px;margin:0">Building pizza that stands up.</h1><h2>h2 · 30.4px Georgia 700</h2><h3>h3 · 19.2px Georgia 700</h3><p>Body: 17px / 1.6 Helvetica Neue.</p><p class="eyebrow">Clause eyebrow · mono 0.8rem uppercase</p><p class="cite">_brand-extraction.json § type</p></section>
+<section id="components"><p class="eyebrow">Components</p><h2>Button, card, blockquote</h2>
+<p><a href="#" style="display:inline-block;padding:12px 22px;border-radius:4px;background:#c8102e;color:#fff;font-weight:700;text-decoration:none">Explore education</a> <a href="#" style="display:inline-block;padding:10px 20px;border-radius:4px;border:2px solid #1f3a5f;color:#1f3a5f;font-weight:700;text-decoration:none">See courses on the Standard</a></p>
+<p class="cite">_brand-extraction.json § componentStyle</p></section>
+<section id="voice"><p class="eyebrow">Voice</p><h2>Deadpan standards-document register</h2><p>“The National Society for Deep-Dish Engineering sets the standards, licenses the practitioners and educates the profession responsible for the structural integrity of deep-dish pizza.”</p><p class="cite">_brand-extraction.json § voice</p></section>
+</main></body></html>

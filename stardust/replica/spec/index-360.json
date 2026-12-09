@@ -1,0 +1,359 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-09T16:35:58.224Z",
+  "url": "http://127.0.0.1:8790/",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "http://127.0.0.1:8790/",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 5743,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Helvetica Neue\", Arial, sans-serif",
+    "n": 29
+   },
+   {
+    "stack": "Georgia, \"Times New Roman\", serif",
+    "n": 18
+   },
+   {
+    "stack": "SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+    "n": 11
+   }
+  ],
+  "loadedFaces": [],
+  "textStyles": [
+   {
+    "key": "14.4/23.04 400 Helvetica Neue",
+    "fontSize": 14.4,
+    "lineHeight": 23.04,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "p": 9,
+     "link": 3
+    },
+    "sample": "Interactive simulation · 4 hours"
+   },
+   {
+    "key": "17/27.2 400 Helvetica Neue",
+    "fontSize": 17,
+    "lineHeight": 27.2,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "p": 11
+    },
+    "sample": "Three credentials, each earned by examination and maintained through continuing…"
+   },
+   {
+    "key": "19.2/23.04 700 Georgia",
+    "fontSize": 19.2,
+    "lineHeight": 23.04,
+    "fontWeight": "700",
+    "fontFamily": "Georgia",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "h3": 9
+    },
+    "sample": "Licensure"
+   },
+   {
+    "key": "30.4/36.48 700 Georgia",
+    "fontSize": 30.4,
+    "lineHeight": 36.48,
+    "fontWeight": "700",
+    "fontFamily": "Georgia",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h2": 5
+    },
+    "sample": "What the Society does"
+   },
+   {
+    "key": "12.8/20.48 400 SFMono-Regular uppercase",
+    "fontSize": 12.8,
+    "lineHeight": 20.48,
+    "fontWeight": "400",
+    "fontFamily": "SFMono-Regular",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "p": 5
+    },
+    "sample": "Clause 1 · Purpose"
+   },
+   {
+    "key": "17/27.2 600 Helvetica Neue",
+    "fontSize": 17,
+    "lineHeight": 27.2,
+    "fontWeight": "600",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "link": 3
+    },
+    "sample": "Education"
+   },
+   {
+    "key": "13.6/21.76 400 SFMono-Regular",
+    "fontSize": 13.6,
+    "lineHeight": 21.76,
+    "fontWeight": "400",
+    "fontFamily": "SFMono-Regular",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "JD"
+   },
+   {
+    "key": "17.6/28.16 400 Georgia",
+    "fontSize": 17.6,
+    "lineHeight": 28.16,
+    "fontWeight": "400",
+    "fontFamily": "Georgia",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "blockquote": 2
+    },
+    "sample": "DDECSS is revised every three years, or within 90 days of any reinterpretation …"
+   },
+   {
+    "key": "12.8/20.48 400 SFMono-Regular",
+    "fontSize": 12.8,
+    "lineHeight": 20.48,
+    "fontWeight": "400",
+    "fontFamily": "SFMono-Regular",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "cite": 2
+    },
+    "sample": "DDECSS 1.3 · Revision Cycle"
+   },
+   {
+    "key": "35.2/42.24 700 Georgia",
+    "fontSize": 35.2,
+    "lineHeight": 42.24,
+    "fontWeight": "700",
+    "fontFamily": "Georgia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Building pizza that stands up."
+   },
+   {
+    "key": "18.4/29.44 400 SFMono-Regular uppercase",
+    "fontSize": 18.4,
+    "lineHeight": 29.44,
+    "fontWeight": "400",
+    "fontFamily": "SFMono-Regular",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Standards · Licensure · Education"
+   },
+   {
+    "key": "18.4/29.44 400 Helvetica Neue",
+    "fontSize": 18.4,
+    "lineHeight": 29.44,
+    "fontWeight": "400",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "The National Society for Deep-Dish Engineering sets the standards, licenses the…"
+   },
+   {
+    "key": "18.4/29.44 700 Helvetica Neue",
+    "fontSize": 18.4,
+    "lineHeight": 29.44,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Explore education"
+   },
+   {
+    "key": "17/27.2 700 Georgia",
+    "fontSize": 17,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "Georgia",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "National Society for Deep-Dish Engineering"
+   },
+   {
+    "key": "17/27.2 700 Helvetica Neue",
+    "fontSize": 17,
+    "lineHeight": 27.2,
+    "fontWeight": "700",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "See courses on the Standard"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(31, 58, 95)",
+    "n": 19
+   },
+   {
+    "color": "rgb(28, 37, 48)",
+    "n": 13
+   },
+   {
+    "color": "rgb(200, 16, 46)",
+    "n": 8
+   },
+   {
+    "color": "rgb(85, 96, 110)",
+    "n": 8
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 6
+   },
+   {
+    "color": "rgb(201, 211, 224)",
+    "n": 2
+   },
+   {
+    "color": "rgb(201, 154, 59)",
+    "n": 1
+   },
+   {
+    "color": "rgb(232, 238, 246)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 49,
+    "n": 27
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":142,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.site","firstText":"National Society for Deep-Dish Engineering"},
+  {"i":1,"region":"main","y":142,"h":862,"background":"rgb(31, 58, 95) + gradient","paddingTop":0,"paddingBottom":0,"selectorHint":"div.hero","firstText":"Standards · Licensure · Education"},
+  {"i":2,"region":"main","y":1004,"h":906,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section","firstText":"Clause 1 · Purpose"},
+  {"i":3,"region":"main","y":1910,"h":935,"background":"rgb(255, 255, 255)","paddingTop":64,"paddingBottom":64,"selectorHint":"section.alt","firstText":"Clause 2 · Credentials"},
+  {"i":4,"region":"main","y":2845,"h":871,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section","firstText":"Clause 3 · The Standard"},
+  {"i":5,"region":"main","y":3715,"h":1046,"background":"rgb(255, 255, 255)","paddingTop":64,"paddingBottom":64,"selectorHint":"section.alt","firstText":"Clause 4 · Education"},
+  {"i":6,"region":"main","y":4761,"h":717,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"section","firstText":"Clause 5 · Chapters"},
+  {"i":7,"region":"footer","y":5477,"h":266,"background":"rgb(20, 40, 66)","paddingTop":40,"paddingBottom":40,"selectorHint":"footer.site","firstText":"National Society for Deep-Dish Engineering · River North, C…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":24,"y":48,"w":16,"h":44,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"National Society for Deep-Dish Engineering","x":24,"y":16,"w":170,"h":109,"fontFamily":"Georgia","fontSize":17,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":4,"href":"/"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Education","x":218,"y":17,"w":82,"h":21,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1,"href":"/education"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Credentials","x":218,"y":59,"w":93,"h":21,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1,"href":"/credentials"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"My Learning","x":218,"y":101,"w":100,"h":21,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1,"href":"/my-learning"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Standards · Licensure · Education","x":24,"y":232,"w":312,"h":59,"fontFamily":"SFMono-Regular","fontSize":18.4,"lineHeight":29.44,"fontWeight":"400","letterSpacing":1.1,"textTransform":"uppercase","textAlign":"start","color":"rgb(201, 154, 59)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Building pizza that stands up.","x":24,"y":309,"w":312,"h":84,"fontFamily":"Georgia","fontSize":35.2,"lineHeight":42.24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"The National Society for Deep-Dish Engineering sets the standards, licenses the…","x":24,"y":412,"w":312,"h":177,"fontFamily":"Helvetica Neue","fontSize":18.4,"lineHeight":29.44,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(232, 238, 246)","lines":6},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore education","x":24,"y":607,"w":203,"h":53,"fontFamily":"Helvetica Neue","fontSize":18.4,"lineHeight":29.44,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/education"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"Section drawing of a deep-dish slice with labeled layers","x":24,"y":719,"w":312,"h":213,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Clause 1 · Purpose","x":24,"y":1080,"w":312,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0.77,"textTransform":"uppercase","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What the Society does","x":24,"y":1114,"w":312,"h":73,"fontFamily":"Georgia","fontSize":30.4,"lineHeight":36.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Licensure","x":49,"y":1239,"w":262,"h":23,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Three credentials, each earned by examination and maintained through continuing…","x":49,"y":1274,"w":262,"h":82,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Education","x":49,"y":1440,"w":262,"h":23,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Courses, simulations and examination preparation, with professional development…","x":49,"y":1475,"w":262,"h":109,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Standards","x":49,"y":1669,"w":262,"h":23,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"The Deep-Dish with Extra Cheese Structural Standards, the profession's governin…","x":49,"y":1704,"w":262,"h":109,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":4},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Clause 2 · Credentials","x":24,"y":1988,"w":312,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0.77,"textTransform":"uppercase","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"The credential ladder","x":24,"y":2021,"w":312,"h":73,"fontFamily":"Georgia","fontSize":30.4,"lineHeight":36.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"JD","x":49,"y":2146,"w":262,"h":22,"fontFamily":"SFMono-Regular","fontSize":13.6,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Junior Dishwasher","x":49,"y":2176,"w":262,"h":23,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"The entry credential for new members and students.","x":49,"y":2211,"w":262,"h":54,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"LDDLC","x":49,"y":2350,"w":262,"h":22,"fontFamily":"SFMono-Regular","fontSize":13.6,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Licensed Deep Dish Line Cook","x":49,"y":2380,"w":262,"h":46,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"The professional license, renewed with 30 professional development hours every …","x":49,"y":2438,"w":262,"h":82,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"BY INVITATION","x":49,"y":2604,"w":262,"h":22,"fontFamily":"SFMono-Regular","fontSize":13.6,"lineHeight":21.76,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Supreme Pizza King or Queen","x":49,"y":2634,"w":262,"h":46,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"The Society's highest designation. Fewer than 40 members hold it.","x":49,"y":2692,"w":262,"h":54,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Clause 3 · The Standard","x":24,"y":2921,"w":312,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0.77,"textTransform":"uppercase","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Deep-Dish with Extra Cheese Structural Standards","x":24,"y":2955,"w":312,"h":146,"fontFamily":"Georgia","fontSize":30.4,"lineHeight":36.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"DDECSS governs materials, vertical elements, layer sequencing, thermal performa…","x":24,"y":3118,"w":312,"h":109,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":4},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"See courses on the Standard","x":24,"y":3243,"w":282,"h":55,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1,"href":"/education"},
+  {"section":4,"region":"main","kind":"text","tag":"blockquote","role":null,"text":"DDECSS is revised every three years, or within 90 days of any reinterpretation …","x":24,"y":3356,"w":312,"h":296,"fontFamily":"Georgia","fontSize":17.6,"lineHeight":28.16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":9},
+  {"section":4,"region":"main","kind":"text","tag":"cite","role":null,"text":"DDECSS 1.3 · Revision Cycle","x":52,"y":3611,"w":260,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Clause 4 · Education","x":24,"y":3793,"w":312,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0.77,"textTransform":"uppercase","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Featured courses","x":24,"y":3826,"w":312,"h":36,"fontFamily":"Georgia","fontSize":30.4,"lineHeight":36.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Load-Bearing Crust Fundamentals","x":49,"y":3915,"w":262,"h":46,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Set the crust wall height, apply the load, and find out whether it holds.","x":49,"y":3973,"w":262,"h":82,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Interactive simulation · 4 hours","x":49,"y":4062,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Members $195 · Non-members $295","x":49,"y":4093,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Licensed Deep Dish Line Cook Exam Prep","x":49,"y":4201,"w":262,"h":46,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Everything on the licensure examination, in the order the examination asks it.","x":49,"y":4259,"w":262,"h":82,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Learning path with certificate · 12 hours","x":49,"y":4349,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Members $495 · Non-members $695","x":49,"y":4380,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ethics for the Practicing Engineer","x":49,"y":4488,"w":262,"h":46,"fontFamily":"Georgia","fontSize":19.2,"lineHeight":23.04,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Case study: a customer requests thin crust.","x":49,"y":4546,"w":262,"h":54,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Mandatory annual module · 1 hour","x":49,"y":4609,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Members free · Non-members $45","x":49,"y":4640,"w":262,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Clause 5 · Chapters","x":24,"y":4837,"w":312,"h":20,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0.77,"textTransform":"uppercase","textAlign":"start","color":"rgb(200, 16, 46)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Where the Society meets","x":24,"y":4871,"w":312,"h":73,"fontFamily":"Georgia","fontSize":30.4,"lineHeight":36.48,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 58, 95)","lines":2},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"Chicagoland, Detroit, New York (probationary) and a student chapter. The annual…","x":24,"y":4961,"w":312,"h":136,"fontFamily":"Helvetica Neue","fontSize":17,"lineHeight":27.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":5},
+  {"section":6,"region":"main","kind":"text","tag":"blockquote","role":null,"text":"The Naples Chapter meets informally, at no fixed address, and has not yet ackno…","x":24,"y":5154,"w":312,"h":260,"fontFamily":"Georgia","fontSize":17.6,"lineHeight":28.16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(28, 37, 48)","lines":8},
+  {"section":6,"region":"main","kind":"text","tag":"cite","role":null,"text":"Bylaws, Article IX · Honorary Chapters","x":52,"y":5352,"w":260,"h":41,"fontFamily":"SFMono-Regular","fontSize":12.8,"lineHeight":20.48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(85, 96, 110)","lines":2},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"National Society for Deep-Dish Engineering · River North, Chicago","x":24,"y":5532,"w":312,"h":46,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(201, 211, 224)","lines":2},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"Education · Credentials · My Learning","x":24,"y":5592,"w":312,"h":23,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(201, 211, 224)","lines":1},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Education","x":24,"y":5595,"w":65,"h":17,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/education"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"Credentials","x":101,"y":5595,"w":73,"h":17,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/credentials"},
+  {"section":7,"region":"footer","kind":"control","tag":"a","role":"link","text":"My Learning","x":186,"y":5595,"w":80,"h":17,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/my-learning"},
+  {"section":7,"region":"footer","kind":"text","tag":"p","role":null,"text":"A fictional association created for demonstration purposes.","x":24,"y":5630,"w":312,"h":59,"fontFamily":"Helvetica Neue","fontSize":14.4,"lineHeight":23.04,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2}
+ ]
+}

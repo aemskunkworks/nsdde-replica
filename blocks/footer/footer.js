@@ -2,19 +2,26 @@ import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
 
 /**
- * loads and decorates the footer
- * @param {Element} block The footer block element
+ * footer — NSDDE site footer on the deep blueprint ground.
+ *
+ * Authored /footer document (default content, by section):
+ *   1. address line, then the link line (links separated by " · ")
+ *   2. the disclaimer line, drawn above a hairline rule
  */
 export default async function decorate(block) {
-  // load footer as fragment
   const footerMeta = getMetadata('footer');
   const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
   const fragment = await loadFragment(footerPath);
+  if (!fragment) return;
 
-  // decorate footer DOM
-  block.textContent = '';
-  const footer = document.createElement('div');
-  while (fragment.firstElementChild) footer.append(fragment.firstElementChild);
-
-  block.append(footer);
+  const container = document.createElement('div');
+  container.className = 'footer-container';
+  [...fragment.children].forEach((section, i) => {
+    const band = document.createElement('div');
+    band.className = i === 0 ? 'footer-main' : 'footer-note';
+    const content = section.querySelector('.default-content-wrapper') || section;
+    band.append(...content.childNodes);
+    container.append(band);
+  });
+  block.replaceChildren(container);
 }

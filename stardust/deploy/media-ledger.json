@@ -1,0 +1,26 @@
+{
+  "media/nsdde/nsdde-logo.svg": {
+    "status": "uploaded",
+    "file": "stardust/.work/media/nsdde-logo.svg",
+    "size": 386,
+    "sha256": "336ed401ca1d311209d328baaaca687923e736480ec83a8f6ea639f7d1eb77e6",
+    "contentType": "image/svg+xml",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemskunkworks/nsdde-replica/media/nsdde/nsdde-logo.svg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T17:06:29.200Z"
+  },
+  "media/nsdde/section-drawing.svg": {
+    "status": "uploaded",
+    "file": "stardust/.work/media/section-drawing.svg",
+    "size": 1625,
+    "sha256": "9f11f2eec58937f168fd1f7e7916aaa94e217090d605f11a244cc3a91fb06e6e",
+    "contentType": "image/svg+xml",
+    "source": null,
+    "contentUrl": "https://content.da.live/aemskunkworks/nsdde-replica/media/nsdde/section-drawing.svg",
+    "httpStatus": 201,
+    "attempts": 1,
+    "ts": "2026-12-09T17:06:29.948Z"
+  }
+}

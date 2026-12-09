@@ -1,0 +1,385 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/index-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2704,
+  "textLen": 2567,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Building pizza that stands up.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What the Society does",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensure",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Standards",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The credential ladder",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Junior Dishwasher",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Supreme Pizza King or Queen",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep-Dish with Extra Cheese Stru",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured courses",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Load-Bearing Crust Fundamentals",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook Exa",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ethics for the Practicing Engine",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where the Society meets",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Clause 1 · Purpose",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 2 · Credentials",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 3 · The Standard",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 4 · Education",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 5 · Chapters",
+    "color": "rgb(200, 16, 46)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "wrap",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "grid-3",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "grid-3",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "wrap",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "grid-3",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "wrap",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2704,
+  "textLen": 2567,
+  "images": [
+   {
+    "src": "nsdde-logo.svg",
+    "natural": "150x150",
+    "rendered": "44x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Building pizza that stands up.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What the Society does",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensure",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Standards",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The credential ladder",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Junior Dishwasher",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Supreme Pizza King or Queen",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep-Dish with Extra Cheese Stru",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured courses",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Load-Bearing Crust Fundamentals",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook Exa",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ethics for the Practicing Engine",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where the Society meets",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Clause 1 · Purpose",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 2 · Credentials",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 3 · The Standard",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 4 · Education",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 5 · Chapters",
+    "color": "rgb(200, 16, 46)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "cards",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "cards",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   },
+   {
+    "sel": "cards",
+    "width": 1072,
+    "left": 184
+   },
+   {
+    "sel": "container",
+    "width": 1120,
+    "left": 160
+   }
+  ]
+ }
+}
