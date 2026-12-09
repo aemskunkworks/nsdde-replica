@@ -1,9 +1,9 @@
 {
   "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
-  "url": "http://127.0.0.1:8791/index-proposed.html",
+  "url": "https://main--nsdde-replica--aemskunkworks.aem.page/",
   "width": 1440,
   "vh": 900,
-  "height": 2997,
+  "height": 2996,
   "chunks": 4,
   "denialCheck": "ok",
   "freeze": "applied",
@@ -21,5 +21,5 @@
     "chains": 0,
     "delays": []
   },
-  "at": "2026-12-09T16:43:07.235Z"
+  "at": "2026-12-09T17:11:58.410Z"
 }

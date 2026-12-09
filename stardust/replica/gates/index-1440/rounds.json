@@ -36,6 +36,17 @@
           "counted": 3
         }
       ]
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "pub1",
+          "at": "2026-12-09T17:12:28.967Z",
+          "verdict": "fail",
+          "kind": "first"
+        }
+      ],
+      "decisions": []
     }
   }
 }
