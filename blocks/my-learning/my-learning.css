@@ -26,13 +26,13 @@
 /* summary: three stat tiles */
 .my-learning .my-learning-summary {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--spacing-gap);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   margin: 0 0 24px;
 }
 
 .my-learning .my-learning-summary > div {
-  padding: 16px 20px;
+  padding: 12px;
   border: 1px solid var(--color-border);
   border-top: 4px solid var(--color-primary);
   background: var(--color-surface);
@@ -43,6 +43,7 @@
   font-size: 0.8rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
   color: var(--color-accent);
 }
 
@@ -114,6 +115,14 @@
 }
 
 @media (width >= 821px) {
+  .my-learning .my-learning-summary {
+    gap: var(--spacing-gap);
+  }
+
+  .my-learning .my-learning-summary > div {
+    padding: 16px 20px;
+  }
+
   .my-learning .my-learning-list {
     grid-template-columns: repeat(3, 1fr);
   }
