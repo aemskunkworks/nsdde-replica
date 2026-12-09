@@ -160,6 +160,12 @@ main .section:empty {
   display: none;
 }
 
+/* two adjacent paper sections read as one band: no doubled 64px gap (inner pages;
+   on the homepage every paper section borders an alt band or the hero) */
+main > .section:not(.alt, .hero-container) + .section:not(.alt, .hero-container) {
+  padding-top: 0;
+}
+
 /* section eyebrow: label wrapper set by blocks (cards head, hero, columns) */
 .eyebrow {
   font-family: var(--font-mono);
