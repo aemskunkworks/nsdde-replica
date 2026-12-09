@@ -22,3 +22,10 @@
 - block-roundtrip (whole page, --ew): 0 structural 🔴; EW editable 48/48.
 - davids-model-lint: PASS (0 🔴; 🟡 D1 on cards — justified: repeating units; 🟡 D4 SVG media — verified pure-vector).
 - Published origin (main--nsdde-replica--aemskunkworks.aem.page), pub2: pixel 0.08% @1440 and @360, Δh 0, clipped 0, content-presence missing/hidden 0; content-diff nothing-lost 🟡 1 (drawing labels) pending owner decision.
+
+## Inner pages from _import/content (2026-12-09)
+- Deployed + published: /education, /credentials, /education/load-bearing-crust-fundamentals, /education/licensed-deep-dish-line-cook-exam-prep. Not uploaded: index (live homepage kept), nav and footer (live documents match the mock: logo + wordmark, three links, no sign-in button; footer carries the disclaimer). /my-learning held until blocks/my-learning/my-learning.js is supplied.
+- New blocks: `table`, `accordion` (AEM Block Collection markup, adapted to MOVE authored nodes — no innerHTML re-parse).
+- Content change: the course pages nested a `table` block in a `columns` cell (D2 🔴). Course facts re-authored as `<li><strong>Label</strong> value</li>` in the same cell, styled like the table block; the table's "Detail | (empty)" header row was dropped.
+- cards: bold-paragraph titles supported (runtime button classes removed from the title link); section labels marked by the block (`.eyebrow`), replacing the global default-content `p` rule.
+- Adjacent paper sections drop their second top padding; homepage re-gated at 1440: pixel 0.08 %, Δh 0.
