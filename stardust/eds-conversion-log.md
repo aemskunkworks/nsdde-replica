@@ -29,3 +29,4 @@
 - Content change: the course pages nested a `table` block in a `columns` cell (D2 🔴). Course facts re-authored as `<li><strong>Label</strong> value</li>` in the same cell, styled like the table block; the table's "Detail | (empty)" header row was dropped.
 - cards: bold-paragraph titles supported (runtime button classes removed from the title link); section labels marked by the block (`.eyebrow`), replacing the global default-content `p` rule.
 - Adjacent paper sections drop their second top padding; homepage re-gated at 1440: pixel 0.08 %, Δh 0.
+- /my-learning: previewed only (not published). blocks/my-learning/my-learning.js supplied by the owner (one line wrapped for max-len); my-learning.css written with tokens. Signed-out render = the block's sample data + "Sample courses shown" note. Page opens with a default-content h1, so styles.css gives that section the inner-hero band. 360px overflow sweep: every page scrollWidth = 360.
