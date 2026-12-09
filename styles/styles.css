@@ -160,9 +160,26 @@ main .section:empty {
   display: none;
 }
 
+/* a page that opens with a default-content <h1> (no hero block) gets the inner-hero band */
+main > .section:first-of-type:has(.default-content-wrapper h1) {
+  padding: 72px 0;
+  background-color: var(--color-primary);
+  background-image:
+    linear-gradient(rgb(255 255 255 / 6%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 6%) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--color-hero-text);
+}
+
+main > .section:first-of-type:has(.default-content-wrapper h1) p {
+  max-width: 34em;
+  font-size: 1.15rem;
+}
+
 /* two adjacent paper sections read as one band: no doubled 64px gap (inner pages;
    on the homepage every paper section borders an alt band or the hero) */
-main > .section:not(.alt, .hero-container) + .section:not(.alt, .hero-container) {
+main > .section:not(.alt, .hero-container, :has(.default-content-wrapper h1))
+  + .section:not(.alt, .hero-container) {
   padding-top: 0;
 }
 

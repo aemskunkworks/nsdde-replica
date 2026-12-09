@@ -233,7 +233,9 @@ export default async function decorate(block) {
     render(block, cfg, await loadFromAlm(cfg, token), 'live');
   } catch (e) {
     if (e.status === 401 || e.status === 403) {
-      try { window.sessionStorage.removeItem(TOKEN_KEY); } catch (ignore) { /* storage unavailable */ }
+      try {
+        window.sessionStorage.removeItem(TOKEN_KEY);
+      } catch (ignore) { /* storage unavailable */ }
       render(block, cfg, SAMPLE, 'sample');
     } else {
       // eslint-disable-next-line no-console
