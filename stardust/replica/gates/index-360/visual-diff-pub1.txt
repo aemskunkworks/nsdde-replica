@@ -1,0 +1,454 @@
+[live-session] waiting to pace live navigations to main--nsdde-replica--aemskunkworks.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 832 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-pub1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5336,
+  "textLen": 2567,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Building pizza that stands up.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "35.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What the Society does",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensure",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Standards",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The credential ladder",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Junior Dishwasher",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Supreme Pizza King or Queen",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep-Dish with Extra Cheese Stru",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured courses",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Load-Bearing Crust Fundamentals",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook Exa",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ethics for the Practicing Engine",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where the Society meets",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Clause 1 · Purpose",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 2 · Credentials",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 3 · The Standard",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 4 · Education",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 5 · Chapters",
+    "color": "rgb(200, 16, 46)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "wrap",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "wrap",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "wrap",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5336,
+  "textLen": 2449,
+  "images": [
+   {
+    "src": "media_1b2508b3fb9c407dc5d47e301e411358f7b7450e0.svg?width=750&format=webply&optimize=medium",
+    "natural": "150x150",
+    "rendered": "16x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11b2f4550727dd9bb1fc1bc3b971f11348c8ac1e7.svg?width=750&format=webply&optimize=medium",
+    "natural": "220x150",
+    "rendered": "312x213",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Building pizza that stands up.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "35.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What the Society does",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensure",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Education",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Standards",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The credential ladder",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Junior Dishwasher",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Supreme Pizza King or Queen",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Deep-Dish with Extra Cheese Stru",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Featured courses",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Load-Bearing Crust Fundamentals",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Licensed Deep Dish Line Cook Exa",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ethics for the Practicing Engine",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "19.2px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where the Society meets",
+    "color": "rgb(31, 58, 95)",
+    "fontSize": "30.4px",
+    "family": "Times New Roman",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Clause 1 · Purpose",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 2 · Credentials",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 3 · The Standard",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 4 · Education",
+    "color": "rgb(200, 16, 46)"
+   },
+   {
+    "text": "Clause 5 · Chapters",
+    "color": "rgb(200, 16, 46)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "eyebrow",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "hero-headline",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "hero-lede",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "hero-actions",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cards-title",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-body",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-title",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-body",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-title",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-body",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-post",
+    "width": 262,
+    "left": 49
+   },
+   {
+    "sel": "cards-title",
+    "width": 262,
+    "left": 49
+   }
+  ]
+ }
+}

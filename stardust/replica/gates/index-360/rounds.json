@@ -44,6 +44,12 @@
           "at": "2026-12-09T17:12:36.485Z",
           "verdict": "fail",
           "kind": "first"
+        },
+        {
+          "label": "pub2",
+          "at": "2026-12-09T17:15:30.964Z",
+          "verdict": "fail",
+          "kind": "fix"
         }
       ],
       "decisions": []

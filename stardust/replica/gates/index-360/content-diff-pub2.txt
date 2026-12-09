@@ -1,0 +1,36 @@
+[live-session] waiting to pace live navigations to main--nsdde-replica--aemskunkworks.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 625 ms
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 55 text nodes — 15 headings, 5 eyebrows, 2 CTAs, 33 body; 0 img
+  build: 48 text nodes — 15 headings, 5 eyebrows, 2 CTAs, 26 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 46 / build 46
+  attributes (placeholder/aria-label/title): source 1 / build 2; icons: source 1 / build 0
+root "header"
+  source: 4 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 0 body; 0 img
+  build: 4 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 0 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 1 / build 1
+  accepted (invisible, nothing lost): 1 SAME ICON — "0 0 48 48 / 4 shape(s) ↔ media_1b2508b3fb9c407dc5d47e301e411358f7b7450e0.svg"
+root "footer"
+  source: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 3; icons: source 0 / build 0
+
+Findings: 14 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 1 · accepted 🟢 1 (owner 0, auto 1) · advisory 13
+  🟡 MISSING BODY [main]: source body "SAUCE (TOP COURSE)"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "TOPPINGS"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "CHEESE"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "CRUST · LOAD-BEARING"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "2.0 IN MIN."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "SECTION A–A · DDECSS FIG. 4.2"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "APPROVED FOR SERVICE"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING ARIA-LABEL [main]: source <svg> aria-label="Section drawing of a deep-dish slice with labele" has no build <svg> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [main]: build <a> title="Explore education" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="See courses on the Standard" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [main]: source inline svg Section drawing of a deep-dish slice with labeled layers (312×213) at "standards · licensure · education buildi" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA TITLE [footer]: build <a> title="Education" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="Credentials" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [footer]: build <a> title="My Learning" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

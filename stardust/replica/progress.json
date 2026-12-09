@@ -2,14 +2,80 @@
   "index": {
     "type": "home",
     "prototype": "stardust/prototypes/index-proposed.html",
-    "rounds": { "1440": ["iter1 fail (nothing-lost: hero SVG text in <img>)", "iter2 fail (header contract unrecorded)", "iter3 fail (header contract not compared)", "decide extend", "confirm PASS"], "360": ["iter1 fail", "iter2 fail", "iter3 fail", "decide extend", "confirm PASS"] },
+    "rounds": {
+      "360": [
+        "iter1 fail",
+        "iter2 fail",
+        "iter3 fail",
+        "decide extend",
+        "confirm PASS"
+      ],
+      "1440": [
+        "iter1 fail (nothing-lost: hero SVG text in <img>)",
+        "iter2 fail (header contract unrecorded)",
+        "iter3 fail (header contract not compared)",
+        "decide extend",
+        "confirm PASS"
+      ]
+    },
     "gate": {
-      "1440": { "pixel": "0.00%", "dh": 0, "contentDiff": "none", "clipped": 0, "overflow": "ok", "chromeParity": "pass", "headerContract": "pass" },
-      "360": { "pixel": "0.00%", "dh": 0, "contentDiff": "none", "clipped": 0, "overflow": "ok", "chromeParity": "pass", "headerContract": "pass" },
+      "360": {
+        "pixel": "0.00%",
+        "dh": 0,
+        "contentDiff": "none",
+        "clipped": 0,
+        "overflow": "ok",
+        "chromeParity": "pass",
+        "headerContract": "pass"
+      },
+      "1440": {
+        "pixel": "0.00%",
+        "dh": 0,
+        "contentDiff": "none",
+        "clipped": 0,
+        "overflow": "ok",
+        "chromeParity": "pass",
+        "headerContract": "pass"
+      },
       "capProbe": "PASS @2560 (0/7 rows failed)",
-      "gateAll": { "1440": "1 PASS / 0 FAIL", "360": "1 PASS / 0 FAIL" }
+      "gateAll": {
+        "360": "1 PASS / 0 FAIL",
+        "1440": "1 PASS / 0 FAIL"
+      }
     },
     "residuals": [],
-    "motion": { "observed": 0, "implemented": 0, "dead": ["hover .button", "hover nav a", "(3 dead or unobserved on live — no motion on source)"] }
+    "motion": {
+      "observed": 0,
+      "implemented": 0,
+      "dead": [
+        "hover .button",
+        "hover nav a",
+        "(3 dead or unobserved on live — no motion on source)"
+      ]
+    },
+    "published": {
+      "origin": "https://main--nsdde-replica--aemskunkworks.aem.page/",
+      "pub1": {
+        "360": "aligned, same offset",
+        "1440": "aligned 0.11% (−1px @y=72 header rule)"
+      },
+      "pub2": {
+        "360": {
+          "pixel": "0.08%",
+          "dh": 0,
+          "clipped": 0,
+          "contentPresence": "0 missing/hidden",
+          "nothingLost": 1
+        },
+        "1440": {
+          "pixel": "0.08%",
+          "dh": 0,
+          "clipped": 0,
+          "contentPresence": "0 missing/hidden",
+          "nothingLost": 1
+        }
+      },
+      "open": "nothing-lost 🟡: hero drawing SVG labels now inside an <img> (alt carries the aria-label text) — owner decision pending"
+    }
   }
 }

@@ -1,0 +1,3402 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-09T17:12:36.378Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "http://127.0.0.1:8790/",
+  "at": "2026-12-09T17:12:29.689Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5743,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.site > div.wrap > a.brand",
+    "x": 24,
+    "y": 16,
+    "w": 170,
+    "h": 109,
+    "text": "national society for deep-dish engineering",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 17,
+    "w": 82,
+    "h": 21,
+    "text": "education",
+    "href": "/education"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 59,
+    "w": 93,
+    "h": 21,
+    "text": "credentials",
+    "href": "/credentials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 101,
+    "w": 100,
+    "h": 21,
+    "text": "my learning",
+    "href": "/my-learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap > div > p.clause",
+    "x": 24,
+    "y": 232,
+    "w": 312,
+    "h": 59,
+    "text": "Standards · Licensure · Education"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap > div > h1",
+    "x": 24,
+    "y": 309,
+    "w": 312,
+    "h": 84,
+    "level": 1,
+    "text": "building pizza that stands up."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap > div > p",
+    "x": 24,
+    "y": 412,
+    "w": 312,
+    "h": 177,
+    "text": "The National Society for Deep-Dish Engineering sets the standards, licenses the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a.button",
+    "x": 24,
+    "y": 607,
+    "w": 203,
+    "h": 53,
+    "text": "explore education",
+    "href": "/education"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section > div.wrap > p.clause",
+    "x": 24,
+    "y": 1080,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 1 · Purpose"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section > div.wrap > h2",
+    "x": 24,
+    "y": 1114,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "what the society does"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 1239,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "licensure"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 1274,
+    "w": 262,
+    "h": 82,
+    "text": "Three credentials, each earned by examination and maintained through continuing "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 1440,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "education"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 1475,
+    "w": 262,
+    "h": 109,
+    "text": "Courses, simulations and examination preparation, with professional development "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 1669,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "standards"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 1704,
+    "w": 262,
+    "h": 109,
+    "text": "The Deep-Dish with Extra Cheese Structural Standards, the profession's governing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.alt > div.wrap > p.clause",
+    "x": 24,
+    "y": 1988,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 2 · Credentials"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.alt > div.wrap > h2",
+    "x": 24,
+    "y": 2021,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "the credential ladder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > h3",
+    "x": 49,
+    "y": 2176,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "junior dishwasher"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > p",
+    "x": 49,
+    "y": 2211,
+    "w": 262,
+    "h": 54,
+    "text": "The entry credential for new members and students."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > p.post",
+    "x": 49,
+    "y": 2350,
+    "w": 262,
+    "h": 22,
+    "text": "LDDLC"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > h3",
+    "x": 49,
+    "y": 2380,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "licensed deep dish line cook"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > p",
+    "x": 49,
+    "y": 2438,
+    "w": 262,
+    "h": 82,
+    "text": "The professional license, renewed with 30 professional development hours every t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > p.post",
+    "x": 49,
+    "y": 2604,
+    "w": 262,
+    "h": 22,
+    "text": "BY INVITATION"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > h3",
+    "x": 49,
+    "y": 2634,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "supreme pizza king or queen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card.tier > p",
+    "x": 49,
+    "y": 2692,
+    "w": 262,
+    "h": 54,
+    "text": "The Society's highest designation. Fewer than 40 members hold it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > p.clause",
+    "x": 24,
+    "y": 2921,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 3 · The Standard"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > h2",
+    "x": 24,
+    "y": 2955,
+    "w": 312,
+    "h": 146,
+    "level": 2,
+    "text": "deep-dish with extra cheese structural standards"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > p",
+    "x": 24,
+    "y": 3118,
+    "w": 312,
+    "h": 109,
+    "text": "DDECSS governs materials, vertical elements, layer sequencing, thermal performan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > p > a.button.secondary",
+    "x": 24,
+    "y": 3243,
+    "w": 282,
+    "h": 55,
+    "text": "see courses on the standard",
+    "href": "/education"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section > div.wrap.split > blockquote",
+    "x": 24,
+    "y": 3356,
+    "w": 312,
+    "h": 296,
+    "text": "DDECSS is revised every three years, or within 90 days of any reinterpretation o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.alt > div.wrap > p.clause",
+    "x": 24,
+    "y": 3793,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 4 · Education"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.alt > div.wrap > h2",
+    "x": 24,
+    "y": 3826,
+    "w": 312,
+    "h": 36,
+    "level": 2,
+    "text": "featured courses"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 3915,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "load-bearing crust fundamentals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 3973,
+    "w": 262,
+    "h": 82,
+    "text": "Set the crust wall height, apply the load, and find out whether it holds."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4062,
+    "w": 262,
+    "h": 23,
+    "text": "Interactive simulation · 4 hours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4093,
+    "w": 262,
+    "h": 23,
+    "text": "Members $195 · Non-members $295"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 4201,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "licensed deep dish line cook exam prep"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 4259,
+    "w": 262,
+    "h": 82,
+    "text": "Everything on the licensure examination, in the order the examination asks it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4349,
+    "w": 262,
+    "h": 23,
+    "text": "Learning path with certificate · 12 hours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4380,
+    "w": 262,
+    "h": 23,
+    "text": "Members $495 · Non-members $695"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > h3",
+    "x": 49,
+    "y": 4488,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "ethics for the practicing engineer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p",
+    "x": 49,
+    "y": 4546,
+    "w": 262,
+    "h": 54,
+    "text": "Case study: a customer requests thin crust."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4609,
+    "w": 262,
+    "h": 23,
+    "text": "Mandatory annual module · 1 hour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-3 > div.card > p.meta",
+    "x": 49,
+    "y": 4640,
+    "w": 262,
+    "h": 23,
+    "text": "Members free · Non-members $45"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > p.clause",
+    "x": 24,
+    "y": 4837,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 5 · Chapters"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > h2",
+    "x": 24,
+    "y": 4871,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "where the society meets"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.wrap.split > div > p",
+    "x": 24,
+    "y": 4961,
+    "w": 312,
+    "h": 136,
+    "text": "Chicagoland, Detroit, New York (probationary) and a student chapter. The annual "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section > div.wrap.split > blockquote",
+    "x": 24,
+    "y": 5154,
+    "w": 312,
+    "h": 260,
+    "text": "The Naples Chapter meets informally, at no fixed address, and has not yet acknow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.site > div.wrap > p",
+    "x": 24,
+    "y": 5532,
+    "w": 312,
+    "h": 46,
+    "text": "National Society for Deep-Dish Engineering · River North, Chicago"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.site > div.wrap > p",
+    "x": 24,
+    "y": 5592,
+    "w": 312,
+    "h": 23,
+    "text": "· ·"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.wrap > p > a",
+    "x": 24,
+    "y": 5595,
+    "w": 65,
+    "h": 17,
+    "text": "education",
+    "href": "/education"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.wrap > p > a",
+    "x": 101,
+    "y": 5595,
+    "w": 73,
+    "h": 17,
+    "text": "credentials",
+    "href": "/credentials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.wrap > p > a",
+    "x": 186,
+    "y": 5595,
+    "w": 80,
+    "h": 17,
+    "text": "my learning",
+    "href": "/my-learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.site > div.wrap > p.fict",
+    "x": 24,
+    "y": 5630,
+    "w": 312,
+    "h": 59,
+    "text": "A fictional association created for demonstration purposes."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 59,
+    "controls": 9,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--nsdde-replica--aemskunkworks.aem.page/",
+  "at": "2026-12-09T17:12:36.351Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5742,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.header-container > a.header-brand",
+    "x": 24,
+    "y": 16,
+    "w": 170,
+    "h": 109,
+    "text": "national society for deep-dish engineering",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "p > picture > img",
+    "x": 24,
+    "y": 48,
+    "w": 16,
+    "h": 44,
+    "text": "",
+    "file": "media_1b2508b3fb9c407dc5d47e301e411358f7"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 17,
+    "w": 82,
+    "h": 21,
+    "text": "education",
+    "href": "/education"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 59,
+    "w": 93,
+    "h": 21,
+    "text": "credentials",
+    "href": "/credentials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 218,
+    "y": 101,
+    "w": 100,
+    "h": 21,
+    "text": "my learning",
+    "href": "/my-learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-copy > div.eyebrow > p",
+    "x": 24,
+    "y": 231,
+    "w": 312,
+    "h": 59,
+    "text": "Standards · Licensure · Education"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-copy > div.hero-headline > h1#building-pizza-that-stands-up",
+    "x": 24,
+    "y": 308,
+    "w": 312,
+    "h": 84,
+    "level": 1,
+    "text": "building pizza that stands up."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-copy > div.hero-lede > p",
+    "x": 24,
+    "y": 411,
+    "w": 312,
+    "h": 177,
+    "text": "The National Society for Deep-Dish Engineering sets the standards, licenses the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-actions > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 606,
+    "w": 203,
+    "h": 53,
+    "text": "explore education",
+    "href": "/education"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-figure > picture > img",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 213,
+    "text": "section drawing of a deep-dish slice with labeled layers",
+    "file": "media_11b2f4550727dd9bb1fc1bc3b971f11348"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.cards-container > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 1079,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 1 · Purpose"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.cards-container > div.default-content-wrapper > h2#what-the-society-does",
+    "x": 24,
+    "y": 1113,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "what the society does"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#licensure",
+    "x": 49,
+    "y": 1238,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "licensure"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 1273,
+    "w": 262,
+    "h": 82,
+    "text": "Three credentials, each earned by examination and maintained through continuing "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#education",
+    "x": 49,
+    "y": 1439,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "education"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 1474,
+    "w": 262,
+    "h": 109,
+    "text": "Courses, simulations and examination preparation, with professional development "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#standards",
+    "x": 49,
+    "y": 1668,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "standards"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 1703,
+    "w": 262,
+    "h": 109,
+    "text": "The Deep-Dish with Extra Cheese Structural Standards, the profession's governing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.alt.section > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 1987,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 2 · Credentials"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.alt.section > div.default-content-wrapper > h2#the-credential-ladder",
+    "x": 24,
+    "y": 2020,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "the credential ladder"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#junior-dishwasher",
+    "x": 49,
+    "y": 2175,
+    "w": 262,
+    "h": 23,
+    "level": 3,
+    "text": "junior dishwasher"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 2210,
+    "w": 262,
+    "h": 54,
+    "text": "The entry credential for new members and students."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-post > p",
+    "x": 49,
+    "y": 2349,
+    "w": 262,
+    "h": 22,
+    "text": "LDDLC"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#licensed-deep-dish-line-cook",
+    "x": 49,
+    "y": 2379,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "licensed deep dish line cook"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 2437,
+    "w": 262,
+    "h": 82,
+    "text": "The professional license, renewed with 30 professional development hours every t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-post > p",
+    "x": 49,
+    "y": 2603,
+    "w": 262,
+    "h": 22,
+    "text": "BY INVITATION"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#supreme-pizza-king-or-queen",
+    "x": 49,
+    "y": 2633,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "supreme pizza king or queen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 2691,
+    "w": 262,
+    "h": 54,
+    "text": "The Society's highest designation. Fewer than 40 members hold it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.eyebrow > p",
+    "x": 24,
+    "y": 2920,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 3 · The Standard"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.columns-headline > h2#deep-dish-with-extra-cheese-structural-standards",
+    "x": 24,
+    "y": 2954,
+    "w": 312,
+    "h": 146,
+    "level": 2,
+    "text": "deep-dish with extra cheese structural standards"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.columns-body > p",
+    "x": 24,
+    "y": 3117,
+    "w": 312,
+    "h": 109,
+    "text": "DDECSS governs materials, vertical elements, layer sequencing, thermal performan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-actions > p.button-wrapper > a.button.secondary",
+    "x": 24,
+    "y": 3242,
+    "w": 282,
+    "h": 55,
+    "text": "see courses on the standard",
+    "href": "/education"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.columns-quote > div.columns-quote-text > p",
+    "x": 52,
+    "y": 3375,
+    "w": 260,
+    "h": 225,
+    "text": "DDECSS is revised every three years, or within 90 days of any reinterpretation o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.columns-quote > div.columns-cite > p",
+    "x": 52,
+    "y": 3610,
+    "w": 260,
+    "h": 20,
+    "text": "DDECSS 1.3 · Revision Cycle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.alt.section > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 3792,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 4 · Education"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.alt.section > div.default-content-wrapper > h2#featured-courses",
+    "x": 24,
+    "y": 3825,
+    "w": 312,
+    "h": 36,
+    "level": 2,
+    "text": "featured courses"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#load-bearing-crust-fundamentals",
+    "x": 49,
+    "y": 3914,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "load-bearing crust fundamentals"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 3972,
+    "w": 262,
+    "h": 82,
+    "text": "Set the crust wall height, apply the load, and find out whether it holds."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4061,
+    "w": 262,
+    "h": 23,
+    "text": "Interactive simulation · 4 hours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4092,
+    "w": 262,
+    "h": 23,
+    "text": "Members $195 · Non-members $295"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#licensed-deep-dish-line-cook-exam-prep",
+    "x": 49,
+    "y": 4200,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "licensed deep dish line cook exam prep"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 4258,
+    "w": 262,
+    "h": 82,
+    "text": "Everything on the licensure examination, in the order the examination asks it."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4348,
+    "w": 262,
+    "h": 23,
+    "text": "Learning path with certificate · 12 hours"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4379,
+    "w": 262,
+    "h": 23,
+    "text": "Members $495 · Non-members $695"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-title > h3#ethics-for-the-practicing-engineer",
+    "x": 49,
+    "y": 4487,
+    "w": 262,
+    "h": 46,
+    "level": 3,
+    "text": "ethics for the practicing engineer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-body > p",
+    "x": 49,
+    "y": 4545,
+    "w": 262,
+    "h": 54,
+    "text": "Case study: a customer requests thin crust."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4608,
+    "w": 262,
+    "h": 23,
+    "text": "Mandatory annual module · 1 hour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cards-card > div.cards-meta > p",
+    "x": 49,
+    "y": 4639,
+    "w": 262,
+    "h": 23,
+    "text": "Members free · Non-members $45"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.eyebrow > p",
+    "x": 24,
+    "y": 4836,
+    "w": 312,
+    "h": 20,
+    "text": "Clause 5 · Chapters"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.columns-headline > h2#where-the-society-meets",
+    "x": 24,
+    "y": 4870,
+    "w": 312,
+    "h": 73,
+    "level": 2,
+    "text": "where the society meets"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.columns-prose > div.columns-body > p",
+    "x": 24,
+    "y": 4960,
+    "w": 312,
+    "h": 136,
+    "text": "Chicagoland, Detroit, New York (probationary) and a student chapter. The annual "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.columns-quote > div.columns-quote-text > p",
+    "x": 52,
+    "y": 5173,
+    "w": 260,
+    "h": 169,
+    "text": "The Naples Chapter meets informally, at no fixed address, and has not yet acknow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.columns-quote > div.columns-cite > p",
+    "x": 52,
+    "y": 5351,
+    "w": 260,
+    "h": 41,
+    "text": "Bylaws, Article IX · Honorary Chapters"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-container > div.footer-main > p",
+    "x": 24,
+    "y": 5531,
+    "w": 312,
+    "h": 46,
+    "text": "National Society for Deep-Dish Engineering · River North, Chicago"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-container > div.footer-main > p",
+    "x": 24,
+    "y": 5591,
+    "w": 312,
+    "h": 23,
+    "text": "· ·"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > p > a",
+    "x": 24,
+    "y": 5594,
+    "w": 65,
+    "h": 17,
+    "text": "education",
+    "href": "/education"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > p > a",
+    "x": 101,
+    "y": 5594,
+    "w": 73,
+    "h": 17,
+    "text": "credentials",
+    "href": "/credentials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > p > a",
+    "x": 186,
+    "y": 5594,
+    "w": 80,
+    "h": 17,
+    "text": "my learning",
+    "href": "/my-learning"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-container > div.footer-note > p",
+    "x": 24,
+    "y": 5629,
+    "w": 312,
+    "h": 59,
+    "text": "A fictional association created for demonstration purposes."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 59,
+    "controls": 9,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "building pizza that stands up.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what the society does",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "licensure",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "education",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "standards",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "the credential ladder",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "junior dishwasher",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "licensed deep dish line cook",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "supreme pizza king or queen",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "deep-dish with extra cheese structural standards",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "featured courses",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "load-bearing crust fundamentals",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "licensed deep dish line cook exam prep",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "ethics for the practicing engineer",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "where the society meets",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 52,
+    "y": 19,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 46,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 73,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 100,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 218,
+    "y": 17,
+    "w": 82,
+    "h": 21
+   },
+   {
+    "x": 218,
+    "y": 59,
+    "w": 93,
+    "h": 21
+   },
+   {
+    "x": 218,
+    "y": 101,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 235,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 264,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 310,
+    "w": 258,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 352,
+    "w": 268,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 415,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 445,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 474,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 503,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 533,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 562,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 46,
+    "y": 622,
+    "w": 159,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1082,
+    "w": 152,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 1114,
+    "w": 263,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 1150,
+    "w": 72,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 1239,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1277,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1304,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1331,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1440,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1478,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1505,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1533,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1560,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1669,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1707,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1734,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1761,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1789,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1990,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2021,
+    "w": 226,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 2057,
+    "w": 102,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 2149,
+    "w": 16,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2176,
+    "w": 189,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2214,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2241,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2353,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2380,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2403,
+    "w": 50,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2441,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2468,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2495,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2607,
+    "w": 106,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2634,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2657,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2695,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2722,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2923,
+    "w": 194,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2955,
+    "w": 241,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 2991,
+    "w": 204,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3028,
+    "w": 161,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3064,
+    "w": 161,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3121,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3148,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3175,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3202,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3260,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 52,
+    "y": 3380,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3408,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3436,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3464,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3492,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3520,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3548,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3577,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3613,
+    "w": 207,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3795,
+    "w": 169,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3826,
+    "w": 270,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 3915,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 3938,
+    "w": 143,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 3976,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4003,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4030,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4065,
+    "w": 197,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4096,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4201,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4224,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4262,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4290,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4317,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4352,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4383,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4488,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4511,
+    "w": 90,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4549,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4576,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4612,
+    "w": 221,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4643,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4839,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4871,
+    "w": 284,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 4907,
+    "w": 93,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 4964,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4991,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5018,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5045,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5072,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5178,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5206,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5234,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5262,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5290,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5318,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5354,
+    "w": 223,
+    "h": 15
+   },
+   {
+    "x": 52,
+    "y": 5375,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5535,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5558,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5595,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 89,
+    "y": 5595,
+    "w": 12,
+    "h": 17
+   },
+   {
+    "x": 101,
+    "y": 5595,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 174,
+    "y": 5595,
+    "w": 12,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5595,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5646,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5669,
+    "w": 64,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 52,
+    "y": 19,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 46,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 73,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 100,
+    "w": 107,
+    "h": 20
+   },
+   {
+    "x": 218,
+    "y": 17,
+    "w": 82,
+    "h": 21
+   },
+   {
+    "x": 218,
+    "y": 59,
+    "w": 93,
+    "h": 21
+   },
+   {
+    "x": 218,
+    "y": 101,
+    "w": 100,
+    "h": 21
+   },
+   {
+    "x": 24,
+    "y": 234,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 263,
+    "w": 106,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 309,
+    "w": 258,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 351,
+    "w": 268,
+    "h": 40
+   },
+   {
+    "x": 24,
+    "y": 414,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 444,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 473,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 502,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 532,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 561,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 46,
+    "y": 621,
+    "w": 159,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1081,
+    "w": 152,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 1113,
+    "w": 263,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 1149,
+    "w": 72,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 1238,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1276,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1303,
+    "w": 214,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1330,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1439,
+    "w": 101,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1477,
+    "w": 192,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1504,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1532,
+    "w": 243,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1559,
+    "w": 177,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1668,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 1706,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1733,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1760,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 1788,
+    "w": 111,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 1989,
+    "w": 186,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2020,
+    "w": 226,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 2056,
+    "w": 102,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 2148,
+    "w": 16,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2175,
+    "w": 189,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2213,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2240,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2352,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2379,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2402,
+    "w": 50,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2440,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2467,
+    "w": 256,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2494,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2606,
+    "w": 106,
+    "h": 15
+   },
+   {
+    "x": 49,
+    "y": 2633,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2656,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 2694,
+    "w": 261,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 2721,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 2922,
+    "w": 194,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2954,
+    "w": 241,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 2990,
+    "w": 204,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3027,
+    "w": 161,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3063,
+    "w": 161,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 3120,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3147,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3174,
+    "w": 270,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 3201,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 48,
+    "y": 3259,
+    "w": 234,
+    "h": 21
+   },
+   {
+    "x": 52,
+    "y": 3379,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3407,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3435,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3463,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3491,
+    "w": 174,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3519,
+    "w": 218,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3547,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3576,
+    "w": 55,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 3612,
+    "w": 207,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3794,
+    "w": 169,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3825,
+    "w": 270,
+    "h": 35
+   },
+   {
+    "x": 49,
+    "y": 3914,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 3937,
+    "w": 143,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 3975,
+    "w": 234,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4002,
+    "w": 242,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4029,
+    "w": 46,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4064,
+    "w": 197,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4095,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4200,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4223,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4261,
+    "w": 205,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4289,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4316,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4351,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4382,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4487,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4510,
+    "w": 90,
+    "h": 22
+   },
+   {
+    "x": 49,
+    "y": 4548,
+    "w": 251,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4575,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 49,
+    "y": 4611,
+    "w": 221,
+    "h": 17
+   },
+   {
+    "x": 49,
+    "y": 4642,
+    "w": 222,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4838,
+    "w": 161,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4870,
+    "w": 284,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 4906,
+    "w": 93,
+    "h": 35
+   },
+   {
+    "x": 24,
+    "y": 4963,
+    "w": 238,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 4990,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5017,
+    "w": 252,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5044,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 5071,
+    "w": 62,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5177,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5205,
+    "w": 241,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5233,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5261,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5289,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5317,
+    "w": 180,
+    "h": 20
+   },
+   {
+    "x": 52,
+    "y": 5353,
+    "w": 223,
+    "h": 15
+   },
+   {
+    "x": 52,
+    "y": 5374,
+    "w": 61,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5534,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5557,
+    "w": 134,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5594,
+    "w": 65,
+    "h": 17
+   },
+   {
+    "x": 89,
+    "y": 5594,
+    "w": 12,
+    "h": 17
+   },
+   {
+    "x": 101,
+    "y": 5594,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 174,
+    "y": 5594,
+    "w": 12,
+    "h": 17
+   },
+   {
+    "x": 186,
+    "y": 5594,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5645,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 5668,
+    "w": 64,
+    "h": 17
+   }
+  ]
+ }
+}

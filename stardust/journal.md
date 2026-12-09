@@ -18,3 +18,7 @@
 ## source-fidelity-gate — index passes at 1440 and 360 (2026-12-09)
 - iter1: nothing-lost 🟡 (hero drawing labels lost inside <img>) → SVG inlined. iter2/iter3: pixel 0.00%, failed only on the unrecorded/uncompared header contract → chrome-explore + chrome-compare (0 errors); decide extend; confirm round PASS at both widths.
 - cap-probe PASS @2560; gate-all prototype tables 1 PASS each; motion: none on source, none implemented.
+
+## handoff — deployed to EDS, one owner decision open (2026-12-09)
+- Repo aemskunkworks/nsdde-replica (main), DA aemskunkworks/nsdde-replica: /index, /nav, /footer written, previewed, published. Media: nsdde/nsdde-logo.svg, nsdde/section-drawing.svg.
+- Published gate pub2: pixel 0.08% @1440/@360, Δh 0, clipped 0, content-presence 0 missing. Remaining: nothing-lost 🟡 for the drawing labels (now inside the authored image). Accepting it is the owner's call — asked.
